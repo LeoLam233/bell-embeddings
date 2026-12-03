@@ -1,0 +1,624 @@
+% !TeX program = pdflatex
+\documentclass[11pt,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext}
+\usepackage{mathtools}
+\usepackage{newtxmath}
+\usepackage{microtype,booktabs,enumitem,needspace}
+\usepackage{tikz}
+\usepackage[a4paper,left=28mm,right=28mm,top=24mm,bottom=26mm,
+  includefoot,footskip=10mm]{geometry}
+\usepackage[hidelinks,unicode]{hyperref}
+\usepackage{bookmark}
+\linespread{1.045}
+\setlength{\emergencystretch}{1em}
+\clubpenalty=10000
+\widowpenalty=10000
+\makeatletter
+\renewcommand{\@settitle}{%
+  \begin{center}
+    \fontsize{17}{20}\selectfont\bfseries\@title
+  \end{center}}
+\renewcommand{\@setauthors}{%
+  \begin{center}
+    \normalsize\authors\par\smallskip
+    \small School of Physics, Sun Yat-sen University, Guangzhou, China\par
+    \href{mailto:lindh9@mail2.sysu.edu.cn}{\nolinkurl{lindh9@mail2.sysu.edu.cn}}
+  \end{center}}
+\makeatother
+\hypersetup{
+  pdftitle={Classical simulation and Bell embeddings by independent source copies},
+  pdfsubject={Independent-source correlations, laminar set families, and Bell nonlocality},
+  pdfkeywords={quantum networks, network nonlocality, Bell correlations, undecidability},
+  pdfauthor={Dehao Lin},
+  pdflang={en}
+}
+\setlist[enumerate,1]{label=\textup{(\roman*)},leftmargin=2.5em,
+  topsep=4pt,itemsep=2pt,parsep=0pt}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\numberwithin{equation}{section}
+\newcommand{\Ch}{\mathcal C_H}
+\newcommand{\Qh}{\mathcal Q_H}
+\newcommand{\Loc}{C_{\mathrm{loc}}}
+\newcommand{\Cq}{C_{\mathrm q}}
+\newcommand{\Cqa}{C_{\mathrm{qa}}}
+\newcommand{\cH}{\mathcal H}
+\newcommand{\cO}{\mathcal O}
+\newcommand{\one}{\mathbb{I}}
+\newcommand{\TV}{d_{\mathrm{TV}}}
+\DeclareMathOperator{\tr}{Tr}
+\DeclareMathOperator{\ran}{ran}
+\DeclareMathOperator{\rank}{rank}
+\DeclareMathOperator{\supp}{supp}
+\DeclareMathOperator{\dist}{dist}
+\newcommand{\doi}[2]{\href{https://doi.org/#1}{#2}}
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\title[Classical simulation and Bell embeddings]{Classical simulation and Bell embeddings\\ by independent source copies}
+\author{Dehao Lin}
+\date{}
+\pagestyle{plain}
+\raggedbottom
+\begin{document}
+\begin{abstract}
+We classify finite networks of independent sources in which fixed local quantum
+measurements can be simulated classically for every finite choice of output alphabets.
+After retaining the maximal source supports, the criterion is that the sets of sources
+incident to the parties form a laminar family. If two incidence rows cross, the network
+encodes bipartite Bell behaviors by recording settings at all recipients of two sources.
+For the converse, we order the recipients of a setting source and switch between
+independent copies of each other source at a recipient it misses. Neighboring
+recipients retain their joint laws, and the endpoints share only the chosen
+preparation. This gives a single-share setting readout and a robust inverse bound in
+total variation with constant $k+\ell+1$ for setting sources of sizes $k,\ell$.
+The same incidence criterion characterizes closedness for every finite choice of output
+alphabets and decidability of exact closure membership for real algebraic data at each
+fixed choice. The undecidability implication uses the fixed-size Bell membership
+theorem of Fu, Miller and Slofstra. At a crossing, four outputs per party suffice to
+witness nonclassicality, and a three-setting Bell result gives nine for nonclosedness.
+\end{abstract}
+\maketitle
+
+\section{The network and its classification}
+
+A network of independent sources distributes one share of each source to every party
+it reaches. Each party has one fixed local measurement and reports an output. In a
+Bell experiment there are also settings, which specify the local measurements. A
+network can record these settings as outputs by giving each setting its own source.
+The difficulty with reversing this construction is that a party may report its
+setting and answer in one joint measurement. Conditioning on that reported setting
+can change the state shared with the other Bell party, even if the setting has the
+prescribed marginal law.
+
+We use agreement among all recipients of a setting source to infer a setting from
+one share of that source. The argument arranges the recipients in a line and uses
+independent preparations of the other sources. Each neighboring pair retains its
+original joint law. At the endpoints, only the designated source is shared.
+The resulting readout supplies the setting for one Bell party, with an error
+controlled by the probability of disagreement.
+
+In a finite source hypergraph $H=(V,E)$, party $v$ has a nonempty finite output alphabet $\cO_v$.
+For $\mathbf O=(\cO_v)_{v\in V}$, let $\Qh(\mathbf O)$ denote the laws from one fixed local
+measurement per party on independent finite-dimensional quantum sources. Write $\Ch(\mathbf O)$ for
+the laws from independent classical source variables and local stochastic responses.
+
+Keep only the distinct maximal nonempty supports. A smaller or duplicate source can be absorbed as
+an independent tensor factor, or as an independent classical coordinate, of a containing support.
+Additional recipients ignore that factor. Conversely a removed source can be constant. Give each
+isolated party a singleton private source to represent its local randomness.
+
+For the resulting family, write $I_v=\{s\in E:v\in s\}$ for the incidence row of party $v$.
+Two rows \emph{cross} if their intersection and each of their two differences are nonempty.
+The rows are \emph{laminar} if any two are disjoint or nested, with equality allowed.
+In a laminar family, the distinct rows form an inclusion forest. A crossing singles out
+three source roles. One source meets both parties, and each of the other two meets just
+one of them. Figure~\ref{fig:incidence} shows these possibilities.
+
+\begin{figure}[htbp]
+\centering\small
+\begin{minipage}[t]{.46\linewidth}
+\centering
+\textbf{(a) Laminar rows}\par\smallskip
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Party & $ABC$ & $BCD$\\
+\midrule
+$A$   & 1 & 0\\
+$B,C$ & 1 & 1\\
+$D$   & 0 & 1\\
+\bottomrule
+\end{tabular}
+\end{minipage}\hfill
+\begin{minipage}[t]{.46\linewidth}
+\centering
+\textbf{(b) Crossing rows}\par\smallskip
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Party & $S$ & $T$ & $Z$\\
+\midrule
+$A$ & 1 & 0 & 1\\
+$B$ & 0 & 1 & 1\\
+\bottomrule
+\end{tabular}
+\end{minipage}
+\caption{A \(1\) indicates that a party receives a share from the source at the head
+of its column. In (a), the disjoint rows of \(A\) and \(D\) are both contained in the
+common row of \(B\) and \(C\). In (b), the displayed columns already witness a crossing
+between \(A\) and \(B\). The ambient network may have further parties and sources.}
+\label{fig:incidence}
+\end{figure}
+
+\begin{theorem}[Classification]\label{thm:classification}
+For a finite source hypergraph \(H\), the following conditions are equivalent.
+\begin{enumerate}
+\item\label{it:laminar} The family \(\{I_v:v\in V\}\) is laminar.
+\item\label{it:classical} For every \(\mathbf O\),
+      \(\Qh(\mathbf O)=\Ch(\mathbf O)\).
+\item\label{it:closed} For every \(\mathbf O\), \(\Qh(\mathbf O)\) is closed.
+\item\label{it:decidable} For every fixed \(\mathbf O\), membership of a real
+      algebraic probability table in \(\overline{\Qh(\mathbf O)}\) is decidable.
+\end{enumerate}
+\end{theorem}
+
+The closure here and throughout is in the ordinary finite-dimensional table space. Real algebraic
+entries are supplied exactly, for example by defining polynomials and rational isolating intervals.
+Laminarity can be tested by scanning each pair of incidence rows for the simultaneous column types
+$(1,0),(0,1),(1,1)$.
+
+In detail, a quantum source on support $s$ prepares a density matrix $\rho_s$ on $\bigotimes_{v\in
+s}\cH_{s,v}$, all spaces finite dimensional. Party $v$ measures its shares with a single
+positive operator-valued measure (POVM) $M^v$. For an output tuple $o=(o_v)_{v\in V}$, the joint law has entries
+\begin{equation}\label{eq:quantum}
+ p(o)=\tr\!\left[\left(\bigotimes_{s\in E}\rho_s\right)
+                  \left(\bigotimes_{v\in V}M^v_{o_v}\right)\right].
+\end{equation}
+In a classical realization each source samples an independent variable $\lambda_s$ of law $\eta_s$.
+The parties use stochastic kernels $k_v$ and local randomness, giving $\Ch(\mathbf O)$ by
+\begin{equation}\label{eq:classical}
+ p(o)=\int\prod_{v\in V} k_v\bigl(o_v\mid(\lambda_s)_{s\ni v}\bigr)
+                  \prod_{s\in E}d\eta_s(\lambda_s).
+\end{equation}
+Both models allow local randomness and forbid communication. Finite classical variables can be sent
+as orthogonal states. The general finite-cardinality result of Rosset, Gisin and Wolfe
+\cite{Rosset} thus also gives $\Ch(\mathbf O)\subseteq\Qh(\mathbf O)$. The arguments below apply
+directly to general classical variables.
+
+Fritz identified the four-party path with a Bell experiment and gave the triangle construction
+\cite[Theorems~2.4 and~2.16]{Fritz}. For an ordinary graph, the rows at the ends of an edge
+are nested exactly when at least one end has degree one. Thus laminarity there means that
+every component is a star or an isolated vertex. With larger source supports, the two
+setting sources in a crossing can themselves have common recipients.
+The use of independent source copies is familiar from quantum inflation \cite{Inflation}.
+Here the joint laws in the auxiliary experiment follow directly from the product
+states in~\eqref{eq:quantum}.
+
+Section~\ref{sec:forest} constructs the classical simulation on the inclusion forest.
+Section~\ref{sec:readout} proves the single-share readout lemma, which gives the
+robust Bell embedding in Section~\ref{sec:bell}. Section~\ref{sec:applications}
+derives the finite-output and decidability consequences. Appendix~\ref{sec:limit}
+gives an explicit algebraic witness for nonclosedness.
+
+\Needspace{7\baselineskip}
+\section{Classical simulation on a laminar forest}\label{sec:forest}
+
+Index the distinct rows by $J\in\mathcal J=\{I_v:v\in V\}$. Laminarity makes their inclusion order
+a forest with root set $\mathcal R$ and children $\operatorname{ch}(J)$ (the maximal strict subrows
+of $J$). Let $B_J=\{v:I_v=J\}$, $U_J=\{v:I_v\subseteq J\}$ and $U_J^\circ=U_J\setminus B_J$. Write
+$p_W$ for the marginal on parties $W$. Two disjoint groups are \emph{source-separated} if no source
+meets both.
+
+The parties at a node see the sources of every descendant. This allows them to reconstruct
+the outputs in their child subtrees and sample their own block conditional on those outputs.
+The only factorization needed for this procedure is across roots and across siblings.
+
+\begin{proposition}\label{prop:forest}
+In a laminar network, the classical laws and the finite-dimensional quantum laws are exactly the
+probability tables satisfying
+\begin{equation}\label{eq:forest}
+ p_V=\bigotimes_{J\in\mathcal R}p_{U_J},\qquad
+ p_{U_J^\circ}=\bigotimes_{K\in\operatorname{ch}(J)}p_{U_K}\quad(J\in\mathcal J).
+\end{equation}
+Equivalently, they are the tables satisfying $p_{U\cup W}=p_U\otimes p_W$ for every pair of
+source-separated groups $U,W$.
+\end{proposition}
+\begin{proof}
+In either model, source-separated groups have independent outputs. Sum out other parties
+in~\eqref{eq:quantum} or~\eqref{eq:classical}, then factor the product of the sources reaching the
+two groups. Different roots use disjoint source sets, as do the child subtrees below any node.
+Successively splitting one group off from the others proves~\eqref{eq:forest} from the separation
+identities.
+
+To simulate a law satisfying~\eqref{eq:forest}, work from the leaves upward. At $J$ the already
+sampled outputs $d$ of its child subtrees have their product law, which is $p_{U_J^\circ}$. Draw
+the tuple for $B_J$ from $p(O_{B_J}\mid d)$, choosing an arbitrary row if $p(d)=0$. This produces
+$p_{U_J}$, and the root product gives the desired law. The following implementation makes every
+step a local response. For each $J$, choose any source $s(J)\in J$ and give it a fresh independent
+random seed for this draw. For fixed $d$, use the seed as a uniform point in $[0,1]$ and cut that
+interval into the conditional probabilities of the possible tuples. If there are $n$ rows and $b$
+possible block outputs, all cut points together partition the interval into at most $1+n(b-1)$
+pieces. Their index is a finite seed of the required law. A source assigned several seeds sends
+their independent tuple. Every party in $B_J$ sees every descendant seed, since $s(K)\in K\subseteq
+J$, and can compute $d$ before taking its own tuple coordinate. Child subtrees use disjoint seeds.
+This gives a finite classical realization. Its orthogonal encoding gives a finite quantum one.
+\end{proof}
+
+Equations~\eqref{eq:forest} are integer polynomial identities in the entries of $p$. They define a
+closed subset of the simplex and admit exact tests by real algebraic arithmetic. This proves
+(ii)--(iv) of Theorem~\ref{thm:classification} in the laminar case, including the unique
+empty-tuple law when $V$ is empty. In Figure~\ref{fig:incidence}(a), the only constraint is
+$p_{AD}=p_A\otimes p_D$. Parties $B,C$ can share any conditional joint law once the outputs of
+$A,D$ have been drawn.
+
+\section{Reading a setting from one share}\label{sec:readout}
+
+For $v$ in a maximal source $S$, suppose part of the output of $v$ is a label $X_v$ in a common
+finite set. Summing the effects with the same label gives the label POVM. To compute a marginal,
+we may discard unused shares and measurements.
+
+\begin{lemma}\label{lem:readout}
+Let $u,r$ be distinct recipients of $S$, $k=|S|$, and let $\delta$ be the probability that the $S$
+labels fail to agree. There is a readout on $r$'s share of $S$ alone whose marginal equals the
+original law of $X_r$. Measured with the original output at $u$, its label $\widehat X$ satisfies
+\begin{equation}\label{eq:path}
+ \Pr[\widehat X\ne X_u]\ \le\ \sum_{i=1}^{k-1}\Pr[X_{v_i}\ne X_{v_{i+1}}]\ \le\ (k-1)\delta
+\end{equation}
+for any ordering $v_1=u,\ldots,v_k=r$ of $S$. The result holds in both source models.
+\end{lemma}
+\begin{proof}
+Use one preparation of $S$. Every other source $h$ misses at least one $v_{j(h)}$, since $S$ is
+maximal and duplicate supports were removed. Prepare two independent copies of $h$. Give a
+recipient $v_i\in h$ its share of the first copy for $i<j(h)$ and of the second for $i>j(h)$. Each
+listed party performs its original measurement once. The parties are distinct, so a share of a copy
+is used at most once. Figure~\ref{fig:path} shows this assignment for four recipients of $S$.
+
+If two consecutive parties both receive $h$, the missing index cannot lie between them. They
+receive the same copy of every common source. The reduced state of that pair is therefore its
+original product of one- and two-party source marginals. Thus each consecutive pair of outcomes has
+its original law. At the two ends, any common $h\ne S$ has a missing index strictly between them.
+Its endpoint shares come from independent preparations. The only shared preparation at the ends is
+$S$.
+
+Consequently the joint endpoint law is obtained in the original network by keeping the measurement
+at $u$ and feeding the label measurement at $r$ its usual $S$ share together with independent local
+inputs of state $\eta=\bigotimes_{h\in I_r\setminus\{S\}}\rho_{h,r}$. Here $\rho_{h,r}$ is the
+one-party marginal at $r$. This procedure defines a POVM on the $S$ share. Indeed a label effect $E$
+becomes $\tr_{\rm aux}[(\one\otimes\eta^{1/2}) E(\one\otimes\eta^{1/2})]$, which preserves
+positivity and takes the sum of the effects to $\one$. Its marginal equals the original one at $r$
+because the local input product is identical.
+
+The endpoint and neighboring labels are jointly defined in the auxiliary experiment. If the
+endpoint labels differ, some neighboring labels differ. The union bound gives~\eqref{eq:path}.
+For classical sources, use independent samples of the source variables for the two copies, and
+average $r$'s response over the product of its other source laws. The same adjacent and endpoint
+marginals give the same bound.
+\end{proof}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,every node/.style={font=\small},line cap=round]
+\foreach \x/\party in {0/{u=v_1},2.55/{v_2},5.10/{v_3},7.65/{r=v_4}} {
+  \node[above] at (\x,0.44) {$\party$};
+  \draw[black!20] (\x,0.40) -- (\x,-2.39);
+}
+\node[anchor=east] at (-0.58,0) {Source $S$};
+\node[anchor=east] at (-0.58,-1.12) {Source $h$};
+\node[anchor=east] at (-0.58,-2.24) {Source $g$};
+\draw[very thick] (0,0) -- (7.65,0);
+\foreach \x in {0,2.55,5.10,7.65}
+  \fill (\x,0) circle[radius=2.2pt];
+\draw[thick] (0,-1.12) -- (2.55,-1.12);
+\fill (0,-1.12) circle[radius=2.2pt];
+\fill (2.55,-1.12) circle[radius=2.2pt];
+\fill (7.65,-1.12) circle[radius=2.2pt];
+\node[above] at (1.275,-1.10) {$h^{(0)}$};
+\node[above left] at (7.65,-1.10) {$h^{(1)}$};
+\node[fill=white,inner sep=1pt,text=black!70] at (5.10,-1.12) {$\times$};
+\draw[thick] (5.10,-2.24) -- (7.65,-2.24);
+\fill (0,-2.24) circle[radius=2.2pt];
+\fill (5.10,-2.24) circle[radius=2.2pt];
+\fill (7.65,-2.24) circle[radius=2.2pt];
+\node[above left] at (0,-2.22) {$g^{(0)}$};
+\node[above] at (6.375,-2.22) {$g^{(1)}$};
+\node[fill=white,inner sep=1pt,text=black!70] at (2.55,-2.24) {$\times$};
+\end{tikzpicture}
+\caption{Independent preparations along four recipients of $S$. A dot marks a share,
+a line joins shares from the same preparation, and a cross marks a missing share.
+The two endpoints originally receive shares from $S,h,g$. The assignment preserves
+each shared preparation at consecutive recipients and leaves only $S$ shared at the
+endpoints. Each of $h,g$ has a further recipient outside $S$ so that all three
+supports in the example are maximal.}
+\label{fig:path}
+\end{figure}
+
+\section{Bell behaviors on a crossing}\label{sec:bell}
+
+Choose crossing rows $I_A,I_B$ and sources
+\begin{equation}\label{eq:crossing}
+ S\in I_A\setminus I_B,\qquad T\in I_B\setminus I_A,\qquad Z\in I_A\cap I_B.
+\end{equation}
+Both $S$ and $T$ have at least two recipients by maximality, since $Z$ meets $A,B$. The setting
+sources $S$ and $T$ may overlap. In Figure~\ref{fig:incidence}(b), $S,T$ supply the
+settings and $Z$ can supply a state shared by the two Bell parties.
+
+A Bell behavior $P(a,b\mid x,y)$ is a conditional probability table on fixed nonempty finite
+setting and answer sets. Denote by $\Loc$ the convex hull of deterministic local strategies. A
+finite-dimensional quantum behavior in $\Cq$ has $P(a,b\mid x,y)=\tr[\omega(M^x_a\otimes N^y_b)]$
+for local POVMs and a fixed bipartite state. Set $\Cqa=\overline{\Cq}$.
+
+\Needspace{4\baselineskip}
+Choose any full-support product setting law $\pi=\mu\otimes\nu$. Let $\pi P$ be the joint law
+of $(x,y,a,b)$. The encoding
+$\iota(P)$ is obtained from this tuple by asking all recipients of $S$ to report $x$, all
+recipients of $T$ to report $y$, and $A,B$ also to report $a,b$ respectively. A party receiving
+both settings reports both. A party outside $S\cup T$ has a singleton alphabet.
+
+Write $d_\pi(P,Q)=\TV(\pi P,\pi Q)$ for total variation with the chosen input law.
+Here $\TV$ on joint laws is half the sum of the absolute differences of their entries.
+The full output tuple determines $(x,y,a,b)$, whence
+\begin{equation}\label{eq:isometry}
+ \TV(\iota(P),\iota(Q))=d_\pi(P,Q)
+ =\tfrac12\sum_{x,y,a,b}\pi(x,y)|P(a,b\mid x,y)-Q(a,b\mid x,y)|.
+\end{equation}
+Full support makes $d_\pi$ a metric with the usual table topology. For $P\in\Cq$, $Z$ supplies its
+realizing bipartite state $\omega$, and $S,T$ supply independent classical copies of $x,y$ to their respective recipients.
+Each Bell party can read its setting and use the indicated POVM as one fixed measurement. For
+$P\in\Loc$, $Z$ sends the shared classical strategy instead.
+
+To recover a Bell behavior from a nearby network law, we infer each setting from its own
+source. The conditional answer laws then come from setting-dependent local measurements
+on a fixed bipartite state.
+
+\begin{theorem}[Robust Bell embedding]\label{thm:robust}
+Write $k=|S|$, $\ell=|T|$, and $\kappa=k+\ell+1$. For any Bell behavior $P$ and any $R\in\Qh$ on
+the output alphabets of $\iota(P)$ there is a $Q\in\Cq$ with
+\begin{equation}\label{eq:robust}
+ d_\pi(P,Q)\le\kappa\,\TV(R,\iota(P)).
+\end{equation}
+For $R\in\Ch$ one can take $Q\in\Loc$. Since both setting sources have at least two
+recipients, the estimate also holds with $K=4(k+\ell)-2$.
+\end{theorem}
+\begin{proof}
+Put $\varepsilon=\TV(R,\iota(P))$. The probability of disagreement inside either setting source is
+at most $\varepsilon$, since its encoded probability is zero. Pick $r\in S\setminus\{A\}$ and $t\in
+T\setminus\{B\}$. These reporters are distinct from both Bell parties. Keep the original
+measurements at $A,B$, and make the readouts of Lemma~\ref{lem:readout} on the $S$ share at $r$ and
+the $T$ share at $t$. Their input shares are distinct even if $r=t$. Marginalizing the other
+measurements preserves the two pair laws in the lemma.
+
+The original $(X_A,Y_B,a,b)$ marginal, with $X_A$ and $Y_B$ the reported settings, is
+within $\varepsilon$ of $\pi P$. In the joint experiment just constructed, we can compare each
+of these labels with its readout. Replacing the two reported settings by their coupled
+readouts gives a law $L$ with
+\begin{equation}\label{eq:coupling}
+ \TV(L,\pi P)\le [1+(k-1)+(\ell-1)]\varepsilon=(k+\ell-1)\varepsilon.
+\end{equation}
+
+The two readouts are performed on independent sources, so their joint law is
+$\widehat\pi=\widehat\mu\otimes\widehat\nu$. Given positive-probability readouts $x,y$, the
+marginal state on $A,B$, before their measurements, has the form
+\begin{equation}\label{eq:conditional}
+ \omega_{AB}\otimes\sigma_A^x\otimes\tau_B^y.
+\end{equation}
+Indeed, combine the marginals of all sources except $S,T$ on $A,B$ into $\omega_{AB}$, allowing a
+one-dimensional share at an absent party. Reading $S$ only updates its local state at $A$, and
+reading $T$ only updates its local state at $B$. Summing each Bell party's original effects over
+its self-reported setting retains only the answer. Feeding these effects $\sigma_A^x$ and
+$\tau_B^y$ defines local POVMs on the shares of $\omega_{AB}$ by the same partial expectation as in
+Lemma~\ref{lem:readout}. Thus $L=\widehat\pi Q$ for a single $Q\in\Cq$. At a local setting with
+zero readout probability, assign any POVM on that same space.
+
+In the classical construction, the tuple of all source variables except those of $S,T$ has a fixed
+law, independent of the readouts. The conditional law of the $S$ variable is obtained by
+multiplying its original law by the readout probability for $x$ and normalizing. The $T$ variable
+depends in the same way on $y$. Integrating them out gives local response kernels. The tuple can
+serve as the shared Bell variable even when infinite. Given it, independently sample the local
+responses for every possible setting. This yields a distribution on finitely many deterministic
+strategy pairs.
+
+\Needspace{4\baselineskip}
+By the marginal assertion in Lemma~\ref{lem:readout}, $\widehat\mu,\widehat\nu$ are the original
+label marginals at $r,t$. Hence $\TV(\widehat\mu,\mu),\TV(\widehat\nu,\nu)\le\varepsilon$. Changing
+one factor at a time gives $\TV(\widehat\pi,\pi)\le2\varepsilon$. Since $\TV(\widehat\pi Q,\pi
+Q)=\TV(\widehat\pi,\pi)$, adding this error to~\eqref{eq:coupling} proves~\eqref{eq:robust}.
+\end{proof}
+
+\begin{corollary}\label{cor:image}
+For every conditional probability table $P$,
+\begin{equation}\label{eq:image}
+ \iota(P)\in\Ch\iff P\in\Loc,\quad
+ \iota(P)\in\Qh\iff P\in\Cq,\quad
+ \iota(P)\in\overline{\Qh}\iff P\in\Cqa.
+\end{equation}
+Furthermore,
+\begin{equation}\label{eq:distance}
+ \kappa^{-1}\dist_\pi(P,\Cq)\ \le\ \dist_{\rm TV}(\iota(P),\Qh)\ \le\ \dist_\pi(P,\Cq).
+\end{equation}
+The same inequalities hold with $\Loc$ and $\Ch$.
+\end{corollary}
+\begin{proof}
+The explicit encoding gives the forward constructions. Set $R=\iota(P)$ in~\eqref{eq:robust} for
+the exact converses. Taking infima in~\eqref{eq:robust} and using the isometry~\eqref{eq:isometry}
+gives both inequalities. Vanishing of the distances yields the closure assertion.
+\end{proof}
+\section{Finite-output consequences and decidability}\label{sec:applications}
+
+Use uniform setting laws in this section. On a crossing we give a witness to the failure of each
+property (ii)--(iv) of Theorem~\ref{thm:classification}.
+
+\subsection{Four outputs and source-separated groups}
+In the CHSH game \cite{CHSH}, binary answers win when $a\oplus b=xy$. The four equations for
+deterministic local responses sum to $0=1$ modulo two. A Bell-local behavior therefore wins with
+probability at most $3/4$. On $(|00\rangle+|11\rangle)/\sqrt2$, let $A$ measure $\sigma_z,\sigma_x$
+and $B$ measure $(\sigma_z+\sigma_x)/\sqrt2,(\sigma_z-\sigma_x)/\sqrt2$, with $\sigma_x,\sigma_z$
+the Pauli matrices and bit zero assigned to eigenvalue $+1$. The four correlators are
+$(1,1,1,-1)/\sqrt2$, giving winning probability $(2+\sqrt2)/4$. Testing this event
+in~\eqref{eq:distance} gives the network separation
+\begin{equation}\label{eq:chsh}
+ \dist_{\rm TV}\bigl(\iota(P_{\rm CHSH}),\Ch\bigr)\ \ge\ \frac{\sqrt2-1}{4\kappa}.
+\end{equation}
+Each Bell party returns a bit pair, and a party in $S\cap T$ returns two setting bits, so at most
+four outputs per party suffice. For example, on the four triple supports of $A,B,C,D$, take
+$S=ACD$, $T=BCD$ and $Z=ABC$. The fourth source $ABD$ can be constant in the forward realization.
+The lower bound applies to models using all four sources and is $(\sqrt2-1)/28$ because $\kappa=7$.
+The four parties report $(x,a),(y,b),(x,y),(x,y)$, respectively. Adding a source on $ABCD$ makes it
+the sole maximal support and permits every joint law.
+
+The encoded quantum law satisfies every source-separation identity, and~\eqref{eq:chsh} excludes it
+from $\Ch$. This example and Proposition~\ref{prop:forest} show that source-separation
+identities characterize $\Ch(\mathbf O)$ for every $\mathbf O$ exactly when the reduced
+incidence rows are laminar. This answers the question of Fritz \cite[Definition~3.3 and
+Problem~3.6]{Fritz} at arbitrary finite output alphabets.
+
+\subsection{Missing limit points and unbounded dimensions}
+The five-setting, binary-answer table $P_*$ of Dykema, Paulsen and Prakash \cite[Remark~4.3 and
+Corollary~4.4]{DPP} has coordinates in $\mathbb Q(\sqrt5)$. Appendix~\ref{sec:limit} constructs
+finite strategies converging to $P_*$ and proves that it has no finite realization.
+Equation~\eqref{eq:image} puts $\iota(P_*)$ in $\overline{\Qh}\setminus\Qh$, still over $\mathbb
+Q(\sqrt5)$. A Bell party uses ten outputs and a joint setting reporter uses twenty-five. For a
+smaller witness, the three-setting binary-answer nonclosedness result of Pauwels
+\cite[Corollary~1]{Pauwels}, also obtained by Douglas \cite[Corollary~3]{Douglas}, supplies a
+behavior in $\Cqa\setminus\Cq$. Equation~\eqref{eq:image} encodes this witness using at most six
+outputs at a Bell party and nine at any other party. These preprint results are used for the
+nine-output bound.
+
+Along every sequence of realizations approaching either missing limit law, the largest source-share
+dimension tends to infinity. A bounded subsequence could be padded to a common finite share
+dimension. At fixed dimensions the state spaces and the sets of POVMs are compact, and the
+probability map~\eqref{eq:quantum} is continuous. Its compact image would contain the missing limit
+point.
+
+\subsection{Fixed alphabets and exact algebraic data}
+Fu, Miller and Slofstra \cite[Theorem~1.1]{FMS} prove that membership of a real algebraic table in
+$\Cqa$ is undecidable when each of the four setting and answer cardinalities exceeds a universal
+constant. Fix one integer $m$ above that threshold and use it for all four. On any fixed network
+with a crossing, the single map $P\mapsto\iota(P)$ places each entry of $P$ divided by $m^2$ at its
+encoded coordinate and fills other coordinates with zeros. This computable map on real algebraic
+tables takes yes instances to yes instances and no instances to no instances by~\eqref{eq:image}. A
+decision algorithm for the network closure at this fixed output tuple would decide the Bell
+problem.
+
+Every local alphabet has at most $m^2$ symbols. To give every party the same alphabet, append
+unused symbols with probability zero. Both this embedding and the local map merging each added
+symbol with a fixed original one preserve realizability and are continuous. The merging map is a
+left inverse, so padding also preserves closure membership in both directions. This completes the
+crossing implications and the proof of Theorem~\ref{thm:classification}.
+
+\appendix
+\section{The algebraic limit and its finite approximants}\label{sec:limit}
+
+Write $c_*=(5+\sqrt5)/2$. For the parameters used below, define the five-setting binary table $p_c$
+by prescribing both one-party probabilities of outcome $1$ to be $c/5$ at all settings and setting
+\begin{equation}\label{eq:five}
+ p_c(1,1\mid i,j)=\begin{cases}c/5,&i=j,\\ c(c-1)/20,&i\ne j.\end{cases}
+\end{equation}
+These data and normalization determine the other three cells. The table $P_*=p_{c_*}$ is the
+endpoint in \cite[Remark~4.3]{DPP}, with the two outcomes interchanged. The endpoint belongs to the
+scalar-sum interval for five projections of Kruglyak, Rabanovich and Samoilenko \cite{KRS}. The
+finite approximants come from repeatedly constructing five projections with a new scalar sum.
+At the endpoint, the corresponding scalar sum is incompatible with the integer trace of a
+finite family of projections.
+
+\subsection*{Finite strategies approaching the endpoint}
+Begin with five identities in dimension one, so their sum is $5\one$. Given five projections $P_i$
+in dimension $d$ with $\sum_iP_i=c\one$, $c>1$, define
+\[
+ \mathcal K=\bigoplus_{i=1}^5\ran P_i,\qquad Vh=c^{-1/2}(P_1h,\ldots,P_5h),\qquad F=\one-VV^*.
+\]
+The map $V$ is isometric. For the coordinate projections $L_i$ of $\mathcal K$, one has
+$L_iVV^*L_i=c^{-1}L_i$, by restricting to the $i$th coordinate. Thus $L_iFL_i=(1-c^{-1})L_i$ and
+$(FL_iF)^2=(1-c^{-1})FL_iF$. The five operators $\tfrac{c}{c-1}FL_iF$ restrict to projections on
+$F\mathcal K$. Their sum there is $\tfrac{c}{c-1}\one$. The dimension of $F\mathcal K$ is
+$\sum_i\rank P_i-d=(c-1)d>0$. Taking the complements of the five new projections gives the scalar
+sum
+\[
+ f(c)=5-\frac{c}{c-1}=4-\frac1{c-1}.
+\]
+Starting with $c_0=5$, the iteration $c_{n+1}=f(c_n)$ decreases to $c_*$. Indeed $f$ is increasing
+on $[c_*,5]$, fixes $c_*$ and satisfies $f(c)<c$ above $c_*$. Its other fixed point is
+$(5-\sqrt5)/2$.
+
+For any such family, measure projections $P_i,\overline{P_j}$ for answer $1$ on a maximally
+entangled state of local dimension $d$, using the Schmidt basis to take the conjugate. Its joint
+entry is $d^{-1}\tr(P_iP_j)$. The parties share a uniform random permutation of the five setting
+names, independent of the settings, and both relabel by it. This finite shared mixture gives
+marginal $c/5$ and equal-setting joint entry $c/5$. For distinct settings it gives the second value
+in~\eqref{eq:five}, since $\sum_{i\ne j}\tr(P_iP_j)=d(c^2-c)$. We obtain $p_{c_n}\in\Cq$ and, by
+continuity of the coordinates, $p_{c_n}\longrightarrow p_{c_*}$.
+
+\Needspace{8\baselineskip}
+\subsection*{Why no finite strategy attains the endpoint}
+Suppose a finite bipartite state $\rho$ and binary effects $A_i,B_i$ realize $p_{c_*}$. We use the
+same symbols for the local effects and their extensions by the opposite identity. Put
+$\sigma=\tr_B\rho$. At identical settings the answers agree with probability one. Since $A_i$ and
+$B_i$ commute, this says
+\begin{equation}\label{eq:synchronous}
+ 0=\tr\rho\bigl[(A_i-B_i)^2+(A_i-A_i^2)+(B_i-B_i^2)\bigr].
+\end{equation}
+Each term in brackets is positive. For positive matrices $C,R$, $\tr(RC)=\|C^{1/2}R^{1/2}\|_2^2$ in
+the Hilbert--Schmidt norm, so zero expectation makes $C$ vanish on the support of $R$. Thus
+$A_i\rho=B_i\rho$ and $(A_i-A_i^2)\sigma=0$. Taking adjoints and using the cyclicity of the partial
+trace on Bob's factor gives
+\[
+ A_i\sigma=\tr_B(B_i\rho)=\tr_B(\rho B_i)=\sigma A_i.
+\]
+Hence $A_i$ restricts to a projection on the nonzero space $D=\supp\sigma$. For $J=\sum_i A_i$ the
+one-party marginals give $\tr(\sigma J)=c_*$. Furthermore $A_j\rho=B_j\rho$ gives
+\[
+ \tr(\sigma J^2)=\sum_{i,j}\tr(\rho A_i B_j)=\sum_{i,j}p_{c_*}(1,1\mid i,j)=c_*^2.
+\]
+The variance of $J$ in $\sigma$ vanishes, so $J|_D=c_*\one_D$. Its trace is both
+$\sum_i\rank(A_i|_D)$ and $c_*\dim D$, an irrational number. This excludes a finite realization and
+finishes the explicit witness.
+
+\begin{thebibliography}{9}
+
+\bibitem{Inflation}
+E.~Wolfe, A.~Pozas-Kerstjens, M.~Grinberg, D.~Rosset, A.~Ac\'in and M.~Navascu\'es,
+\doi{10.1103/PhysRevX.11.021043}{Quantum inflation: A general approach to quantum causal compatibility}, \emph{Phys. Rev. X} \textbf{11} (2021), 021043.
+
+\bibitem{Fritz}
+T.~Fritz,
+\doi{10.1088/1367-2630/14/10/103001}{Beyond Bell's theorem: correlation scenarios},
+\emph{New J. Phys.} \textbf{14} (2012), 103001.
+
+\bibitem{Rosset}
+D.~Rosset, N.~Gisin and E.~Wolfe,
+\doi{10.26421/QIC18.11-12-2}{Universal bound on the cardinality of local hidden
+variables in networks},
+\emph{Quantum Inf. Comput.} \textbf{18} (2018), 910--926.
+
+\bibitem{CHSH}
+J.~F. Clauser, M.~A. Horne, A.~Shimony and R.~A. Holt,
+\doi{10.1103/PhysRevLett.23.880}{Proposed experiment to test local
+hidden-variable theories},
+\emph{Phys. Rev. Lett.} \textbf{23} (1969), 880--884.
+
+\bibitem{DPP}
+K.~Dykema, V.~I. Paulsen and J.~Prakash,
+\doi{10.1007/s00220-019-03301-1}{Non-closure of the set of quantum
+correlations via graphs},
+\emph{Commun. Math. Phys.} \textbf{365} (2019), 1125--1142.
+
+\bibitem{Pauwels}
+J.~Pauwels, The quantum supremum of the \(I_{3322}\) Bell inequality is
+not attained in finite dimension, \arxiv{2608.29734v1} (2026).
+
+\bibitem{Douglas}
+S.~Douglas, The \(I_{3322}\) quantum value is attained spatially but not
+in finite dimension, \arxiv{2609.05555v2} (2026).
+
+\bibitem{FMS}
+H.~Fu, C.~A. Miller and W.~Slofstra,
+\doi{10.1007/s00220-024-05229-7}{The membership problem for constant-sized
+quantum correlations is undecidable},
+\emph{Commun. Math. Phys.} \textbf{406} (2025), 96.
+
+\bibitem{KRS}
+S.~A. Kruglyak, V.~I. Rabanovich and Yu.~S. Samoilenko,
+\doi{10.1023/A:1020193804109}{On sums of projections},
+\emph{Funct. Anal. Appl.} \textbf{36} (2002), 182--195.
+
+\end{thebibliography}
+\end{document}

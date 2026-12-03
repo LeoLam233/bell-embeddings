@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you cite this work, please cite the preprint."
+title: "Classical simulation and Bell embeddings by independent source copies"
+authors:
+  - family-names: Lin
+    given-names: Dehao
+    affiliation: "School of Physics, Sun Yat-sen University, Guangzhou, China"
+version: "1.0.0"
+date-released: "2026-12-04"
+license: CC-BY-4.0
+repository-code: "https://github.com/LeoLam233/bell-embeddings"
+url: "https://github.com/LeoLam233/bell-embeddings/releases/tag/v1.0.0"
+preferred-citation:
+  type: generic
+  title: "Classical simulation and Bell embeddings by independent source copies"
+  authors:
+    - family-names: Lin
+      given-names: Dehao
+  year: 2026
+  version: "1.0.0"
+  notes: "Preprint"
+  url: "https://github.com/LeoLam233/bell-embeddings/releases/tag/v1.0.0"
