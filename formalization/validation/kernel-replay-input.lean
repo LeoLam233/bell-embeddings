@@ -1,0 +1,163 @@
+import BellEmbeddings.Algebraic
+import BellEmbeddings.ClassicalBound
+import BellEmbeddings.ClassicalInverse
+import BellEmbeddings.Classification
+import BellEmbeddings.ClassificationStatement
+import BellEmbeddings.Compactness
+import BellEmbeddings.Crossing
+import BellEmbeddings.DilationMulti
+import BellEmbeddings.FixedEncoding
+import BellEmbeddings.Forest
+import BellEmbeddings.ForestSharedSeed
+import BellEmbeddings.ForwardQuantum
+import BellEmbeddings.FourTriplesExample
+import BellEmbeddings.I3322Bridge
+import BellEmbeddings.Limit
+import BellEmbeddings.Model
+import BellEmbeddings.NetworkLimits
+import BellEmbeddings.NonclosureApplications
+import BellEmbeddings.PaperMain
+import BellEmbeddings.QuantumInverse
+import BellEmbeddings.ReadoutPaper
+import BellEmbeddings.Reduction
+import I3322.MainTheorems
+#check BellEmbeddings.PaperMain.classification
+#print axioms BellEmbeddings.PaperMain.classification
+#check BellEmbeddings.PaperMain.fixed_membership_iff_laminar
+#print axioms BellEmbeddings.PaperMain.fixed_membership_iff_laminar
+#check BellEmbeddings.PaperMain.fixed_crossing_undecidable
+#print axioms BellEmbeddings.PaperMain.fixed_crossing_undecidable
+#check BellEmbeddings.PaperMain.original_networks_uniform
+#print axioms BellEmbeddings.PaperMain.original_networks_uniform
+#check BellEmbeddings.ClassificationStatement.classification_proved_implications
+#print axioms BellEmbeddings.ClassificationStatement.classification_proved_implications
+#check BellEmbeddings.FixedEncoding.fixed_crossing_reduction
+#print axioms BellEmbeddings.FixedEncoding.fixed_crossing_reduction
+#check BellEmbeddings.FixedEncoding.decidesOn_fixed_pullback
+#print axioms BellEmbeddings.FixedEncoding.decidesOn_fixed_pullback
+#check BellEmbeddings.DilationMulti.Cqa_eq_closure_projective
+#print axioms BellEmbeddings.DilationMulti.Cqa_eq_closure_projective
+#check BellEmbeddings.CH_reduced_eq
+#print axioms BellEmbeddings.CH_reduced_eq
+#check BellEmbeddings.QH_reduced_eq
+#print axioms BellEmbeddings.QH_reduced_eq
+#check BellEmbeddings.ClassicalBound.CH_eq_boundedSet
+#print axioms BellEmbeddings.ClassicalBound.CH_eq_boundedSet
+#check BellEmbeddings.ClassicalBound.CH_subset_QH
+#print axioms BellEmbeddings.ClassicalBound.CH_subset_QH
+#check BellEmbeddings.ClassicalBound.CH_isCompact
+#print axioms BellEmbeddings.ClassicalBound.CH_isCompact
+#check BellEmbeddings.Forest.raw_forest_simulation
+#print axioms BellEmbeddings.Forest.raw_forest_simulation
+#check BellEmbeddings.Forest.finiteModel_of_forestEquations
+#print axioms BellEmbeddings.Forest.finiteModel_of_forestEquations
+#check BellEmbeddings.Forest.raw_laminar_quantum_closed
+#print axioms BellEmbeddings.Forest.raw_laminar_quantum_closed
+#check BellEmbeddings.Forest.common_seed_card_bound
+#print axioms BellEmbeddings.Forest.common_seed_card_bound
+#check BellEmbeddings.Forest.conditional_common_seed_card_bound
+#print axioms BellEmbeddings.Forest.conditional_common_seed_card_bound
+#check BellEmbeddings.Readout.classical_paper_readout
+#print axioms BellEmbeddings.Readout.classical_paper_readout
+#check BellEmbeddings.Readout.quantum_paper_readout
+#print axioms BellEmbeddings.Readout.quantum_paper_readout
+#check BellEmbeddings.Crossing.iota_isometry
+#print axioms BellEmbeddings.Crossing.iota_isometry
+#check BellEmbeddings.Crossing.iota_weighted_formula
+#print axioms BellEmbeddings.Crossing.iota_weighted_formula
+#check BellEmbeddings.Crossing.robust_bell_embedding
+#print axioms BellEmbeddings.Crossing.robust_bell_embedding
+#check BellEmbeddings.Crossing.robust_classical
+#print axioms BellEmbeddings.Crossing.robust_classical
+#check BellEmbeddings.Crossing.iota_mem_CH_iff
+#print axioms BellEmbeddings.Crossing.iota_mem_CH_iff
+#check BellEmbeddings.Crossing.classical_distance_bounds
+#print axioms BellEmbeddings.Crossing.classical_distance_bounds
+#check BellEmbeddings.Crossing.robust_quantum
+#print axioms BellEmbeddings.Crossing.robust_quantum
+#check BellEmbeddings.Crossing.iota_mem_QH_iff
+#print axioms BellEmbeddings.Crossing.iota_mem_QH_iff
+#check BellEmbeddings.Crossing.iota_mem_closure_QH_iff
+#print axioms BellEmbeddings.Crossing.iota_mem_closure_QH_iff
+#check BellEmbeddings.Crossing.quantum_distance_bounds
+#print axioms BellEmbeddings.Crossing.quantum_distance_bounds
+#check BellEmbeddings.Classification.CHSH.laminar_iff_all_models_equal
+#print axioms BellEmbeddings.Classification.CHSH.laminar_iff_all_models_equal
+#check BellEmbeddings.Classification.CHSH.laminar_iff_classical_separation
+#print axioms BellEmbeddings.Classification.CHSH.laminar_iff_classical_separation
+#check BellEmbeddings.Classification.CHSH.raw_network_witness
+#print axioms BellEmbeddings.Classification.CHSH.raw_network_witness
+#check BellEmbeddings.Classification.CHSH.four_triples_example
+#print axioms BellEmbeddings.Classification.CHSH.four_triples_example
+#check BellEmbeddings.Classification.CHSH.four_triples_plus_all
+#print axioms BellEmbeddings.Classification.CHSH.four_triples_plus_all
+#check BellEmbeddings.NonclosureApplications.frame_exists
+#print axioms BellEmbeddings.NonclosureApplications.frame_exists
+#check BellEmbeddings.NonclosureApplications.Frame.raw_image_iff
+#print axioms BellEmbeddings.NonclosureApplications.Frame.raw_image_iff
+#check BellEmbeddings.NonclosureApplications.Frame.five_witness
+#print axioms BellEmbeddings.NonclosureApplications.Frame.five_witness
+#check BellEmbeddings.NonclosureApplications.Frame.nine_witness
+#print axioms BellEmbeddings.NonclosureApplications.Frame.nine_witness
+#check BellEmbeddings.NonclosureApplications.laminar_iff_quantum_closed
+#print axioms BellEmbeddings.NonclosureApplications.laminar_iff_quantum_closed
+#check BellEmbeddings.NonclosureApplications.exists_nonclosed_nine
+#print axioms BellEmbeddings.NonclosureApplications.exists_nonclosed_nine
+#check BellEmbeddings.NetworkLimits.pad_QH_iff
+#print axioms BellEmbeddings.NetworkLimits.pad_QH_iff
+#check BellEmbeddings.NetworkLimits.output_card
+#print axioms BellEmbeddings.NetworkLimits.output_card
+#check BellEmbeddings.QuantumCompactness.largestShare_tendsto_atTop
+#print axioms BellEmbeddings.QuantumCompactness.largestShare_tendsto_atTop
+#check BellEmbeddings.Algebraic.Raw.exists_represents_iff
+#print axioms BellEmbeddings.Algebraic.Raw.exists_represents_iff
+#check BellEmbeddings.Algebraic.Raw.laminar_closure_membership_machine
+#print axioms BellEmbeddings.Algebraic.Raw.laminar_closure_membership_machine
+#check BellEmbeddings.Algebraic.Raw.laminar_closure_membership_decidesOn
+#print axioms BellEmbeddings.Algebraic.Raw.laminar_closure_membership_decidesOn
+#check BellEmbeddings.FiveLimit.corner_step
+#print axioms BellEmbeddings.FiveLimit.corner_step
+#check BellEmbeddings.FiveLimit.scalar_tendsto
+#print axioms BellEmbeddings.FiveLimit.scalar_tendsto
+#check BellEmbeddings.FiveLimit.scalar_table_in_Cq
+#print axioms BellEmbeddings.FiveLimit.scalar_table_in_Cq
+#check BellEmbeddings.FiveLimit.table_coordinate_tendsto
+#print axioms BellEmbeddings.FiveLimit.table_coordinate_tendsto
+#check BellEmbeddings.FiveLimit.endpoint_not_in_Cq
+#print axioms BellEmbeddings.FiveLimit.endpoint_not_in_Cq
+#check BellEmbeddings.FiveLimit.explicit_missing_point
+#print axioms BellEmbeddings.FiveLimit.explicit_missing_point
+#check BellEmbeddings.FiveLimit.coordinates_exact
+#print axioms BellEmbeddings.FiveLimit.coordinates_exact
+#check BellEmbeddings.FiveLimit.coordinates_mem_quadratic
+#print axioms BellEmbeddings.FiveLimit.coordinates_mem_quadratic
+#check BellEmbeddings.I3322Bridge.missing_point
+#print axioms BellEmbeddings.I3322Bridge.missing_point
+#check I3322.finiteDimensional_nonattainment
+#print axioms I3322.finiteDimensional_nonattainment
+#check BellEmbeddings.Crossing.tendsto_dPi_zero_iff
+#print axioms BellEmbeddings.Crossing.tendsto_dPi_zero_iff
+#check BellEmbeddings.ForwardQuantum.iota_mem_QH_of_Cq
+#print axioms BellEmbeddings.ForwardQuantum.iota_mem_QH_of_Cq
+#check BellEmbeddings.Crossing.iota_mem_CH_of_Cloc
+#print axioms BellEmbeddings.Crossing.iota_mem_CH_of_Cloc
+#check BellEmbeddings.QH_eq_empty_vertex
+#print axioms BellEmbeddings.QH_eq_empty_vertex
+#check BellEmbeddings.CH_eq_empty_vertex
+#print axioms BellEmbeddings.CH_eq_empty_vertex
+#check BellEmbeddings.NetworkLimits.missing_approximants
+#print axioms BellEmbeddings.NetworkLimits.missing_approximants
+#check BellEmbeddings.Network.mem_reducedSupports_iff
+#print axioms BellEmbeddings.Network.mem_reducedSupports_iff
+#check BellEmbeddings.Network.reduced_covers
+#print axioms BellEmbeddings.Network.reduced_covers
+#check BellEmbeddings.Network.sourceSeparated_reduced_iff
+#print axioms BellEmbeddings.Network.sourceSeparated_reduced_iff
+#check BellEmbeddings.Forest.forestEquations_iff_separated
+#print axioms BellEmbeddings.Forest.forestEquations_iff_separated
+#check BellEmbeddings.Forest.classical_separation
+#print axioms BellEmbeddings.Forest.classical_separation
+#check BellEmbeddings.Forest.quantum_separation
+#print axioms BellEmbeddings.Forest.quantum_separation
+#print BellEmbeddings.PaperMain.FMS1_1_Cqa
+#check @BellEmbeddings.PaperMain.classification

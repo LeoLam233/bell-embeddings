@@ -1,0 +1,2550 @@
+⚠ [2995/3041] Replayed BellEmbeddings.Model
+warning: BellEmbeddings/Model.lean:254:0: automatically included section variable(s) unused in theorem `BellEmbeddings.ClassicalModel.conditionalLaw_integrable`:
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Model.lean:401:8: automatically included section variable(s) unused in theorem `BellEmbeddings.FiniteClassicalModel.readShare_writeShare`:
+  [Fintype V]
+  [Fintype S]
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [Fintype S] [DecidableEq S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Model.lean:478:24: Variable name `s` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _s
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BellEmbeddings/Model.lean:480:22: Variable name `v` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _v
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BellEmbeddings/Model.lean:480:24: Variable name `o` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _o
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BellEmbeddings/Model.lean:481:19: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BellEmbeddings/Model.lean:693:49: Variable name `t` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _t
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BellEmbeddings/Model.lean:739:0: automatically included section variable(s) unused in theorem `BellEmbeddings.ClassicalModel.route_law`:
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Model.lean:760:25: This simp argument is unused:
+  and_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [reducedSupports]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/Model.lean:860:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/Model.lean:895:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [2996/3041] Replayed BellEmbeddings.Readout
+warning: BellEmbeddings/Readout.lean:115:17: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: BellEmbeddings/Readout.lean:145:8: automatically included section variable(s) unused in theorem `BellEmbeddings.Readout.partialTraceAux_apply`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Readout.lean:149:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Readout.partialTraceAux_posSemidef`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Readout.lean:162:22: This simp argument is unused:
+  Matrix.kronecker_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.trace, ← Finset.mul_sum, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/Readout.lean:233:4: This simp argument is unused:
+  ← Matrix.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [K, Matrix.conjTranspose_kronecker, Matrix.conjTranspose_one, ← Matrix.mul_kronecker_mul, one_mul,
+    mul_one, B, gramFactor_spec]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/Readout.lean:265:35: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.false_eq_true, decide_false, ite_false, ite_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/Readout.lean:265:59: This simp argument is unused:
+  decide_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [he, Bool.false_eq_true, ite_false, ite_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/Readout.lean:299:15: This simp argument is unused:
+  Set.mem_univ_pi
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [zip, he, forall_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/Readout.lean:307:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Readout.measurable_updateProfile`:
+  [Fintype S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Readout.lean:346:10: `mul_le_one₀` has been deprecated: No replacement, use constituent lemmas from proof.
+warning: BellEmbeddings/Readout.lean:386:8: This simp argument is unused:
+  Matrix.mul_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.trace_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/Readout.lean:459:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Readout.incidEffect_retained`:
+  [DecidableEq V]
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] [DecidableEq S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Readout.lean:536:86: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BellEmbeddings/Readout.lean:549:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/Readout.lean:557:41: This simp argument is unused:
+  hf
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.false_eq_true, ite_false, ite_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/Readout.lean:583:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/Readout.lean:633:8: automatically included section variable(s) unused in theorem `_private.BellEmbeddings.Readout.0.BellEmbeddings.Readout.measurable_readout_integrand`:
+  [Fintype V]
+  [Fintype S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [Fintype S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Readout.lean:648:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/Readout.lean:653:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/Readout.lean:687:17: This simp argument is unused:
+  dite_eq_left rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/Readout.lean:713:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Readout.localEvent_measurable`:
+  [Fintype V]
+  [Fintype S]
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [Fintype S] [DecidableEq S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Readout.lean:718:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Readout.localEvent_range`:
+  [Fintype V]
+  [Fintype S]
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [Fintype S] [DecidableEq S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Readout.lean:729:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/Readout.lean:753:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/Readout.lean:765:28: This simp argument is unused:
+  Function.update_of_ne hts
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hr ⟨t, ht⟩, hts]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/Readout.lean:789:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Readout.labelRect_full`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Readout.lean:834:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Readout.pathVertex_mem`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Readout.lean:842:15: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: BellEmbeddings/Readout.lean:847:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Readout.exists_geometry`:
+  [Fintype V]
+  [Fintype S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [Fintype S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Readout.lean:957:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Readout.piTensor_one`:
+  [DecidableEq W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Readout.lean:962:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Readout.piTensor_single`:
+  [DecidableEq W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Readout.lean:977:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Readout.piTensor_split`:
+  [DecidableEq W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Readout.lean:1058:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Readout.maskTest_split`:
+  [(w : W) → Fintype (X w)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [(w : W) → Fintype (X w)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Readout.lean:1098:8: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/Readout.lean:1103:8: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/Readout.lean:1184:8: automatically included section variable(s) unused in theorem `BellEmbeddings.Readout.wireAt_self`:
+  [Fintype W]
+  [(w : W) → Fintype (X w)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype W] [(w : W) → Fintype (X w)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Readout.lean:1187:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Readout.wireAt_other`:
+  [Fintype W]
+  [(w : W) → Fintype (X w)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype W] [(w : W) → Fintype (X w)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Readout.lean:1262:24: This simp argument is unused:
+  Matrix.mul_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [effectReadout, Matrix.smul_mul, Matrix.smul_apply, smul_eq_mul, Finset.mul_sum]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/Readout.lean:1262:40: This simp argument is unused:
+  Matrix.smul_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [effectReadout, Matrix.mul_smul, Matrix.smul_apply, smul_eq_mul, Finset.mul_sum]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/Readout.lean:1538:8: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/Readout.lean:1545:8: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [2997/3041] Replayed BellEmbeddings.Crossing
+warning: BellEmbeddings/Crossing.lean:642:10: `mul_le_one₀` has been deprecated: No replacement, use constituent lemmas from proof.
+warning: BellEmbeddings/Crossing.lean:720:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Crossing.exists_reporters`:
+  [Fintype Src]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Src] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Crossing.lean:862:47: This simp argument is unused:
+  Matrix.kronecker_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.sum_apply, Finset.mul_sum]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/Crossing.lean:904:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Crossing.normalizeOr_times_mass`:
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Crossing.lean:910:10: This simp argument is unused:
+  hzero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hMzero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/Crossing.lean:993:8: This simp argument is unused:
+  Matrix.smul_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.trace_smul, basisDensity, Matrix.trace_single_mul, Complex.real_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/Crossing.lean:993:25: This simp argument is unused:
+  Matrix.trace_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.smul_mul, basisDensity, Matrix.trace_single_mul, Complex.real_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/Crossing.lean:1007:30: This simp argument is unused:
+  Matrix.kronecker_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.sum_apply, Finset.sum_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/Crossing.lean:1012:28: This simp argument is unused:
+  Matrix.kronecker_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.sum_apply, Finset.mul_sum]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/Crossing.lean:1024:6: This simp argument is unused:
+  ← Finset.sum_ite_irrel
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [controlledAnswer, basisDensity, Matrix.single_apply, ite_and, ite_mul, mul_ite, eq_comm]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/Crossing.lean:1024:30: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [controlledAnswer, basisDensity, Matrix.single_apply, ite_and, ite_mul, mul_ite, ← Finset.sum_ite_irrel]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/Crossing.lean:1026:6: This simp argument is unused:
+  ← Finset.sum_ite_irrel
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [controlledAnswer, basisDensity, Matrix.single_apply, ite_and, ite_mul, mul_ite, hx, Ne.symm hx]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/Crossing.lean:1026:34: This simp argument is unused:
+  Ne.symm hx
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [controlledAnswer, basisDensity, Matrix.single_apply, ite_and, ite_mul, mul_ite, ← Finset.sum_ite_irrel,
+    hx]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/Crossing.lean:1047:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/Crossing.lean:1075:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Crossing.slotLaw_table`:
+  [Fintype Src]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Src] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [2998/3041] Replayed BellEmbeddings.ReadoutJoint
+warning: BellEmbeddings/ReadoutJoint.lean:229:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Readout.incidEffect_one`:
+  [DecidableEq V]
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] [DecidableEq S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/ReadoutJoint.lean:229:65: Variable name `w` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _w
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BellEmbeddings/ReadoutJoint.lean:237:24: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireAt_one, incidEffect_one, mul_one, q.trace_stateMatrix]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/ReadoutJoint.lean:337:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Readout.readout_effect_wire`:
+  [(v : V) → DecidableEq (O v)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [(v : V) → DecidableEq (O v)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [2999/3041] Replayed BellEmbeddings.QuantumInverseFactor
+warning: BellEmbeddings/QuantumInverseFactor.lean:24:0: automatically included section variable(s) unused in theorem `BellEmbeddings.QuantumInverseFactor.pairSplit_apply`:
+  [Fintype W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/QuantumInverseFactor.lean:59:29: This simp argument is unused:
+  Matrix.kronecker_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.single_apply, ite_and, apply_ite, ite_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/QuantumInverseFactor.lean:162:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/QuantumInverseFactor.lean:191:25: This simp argument is unused:
+  Matrix.kronecker_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [localProbe, Matrix.trace, Matrix.diag_apply, Matrix.mul_apply, LinearMap.sum_apply,
+    LinearMap.smul_apply, LinearMap.smulRight_apply, smul_eq_mul, entryLinear, Crossing.twoEffects,
+    Matrix.submatrix_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/QuantumInverseFactor.lean:208:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BellEmbeddings/QuantumInverseFactor.lean:208:48: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BellEmbeddings/QuantumInverseFactor.lean:233:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3005/3041] Replayed BellEmbeddings.Limit
+warning: BellEmbeddings/Limit.lean:369:39: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: BellEmbeddings/Limit.lean:369:61: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: BellEmbeddings/Limit.lean:369:39: Unused tactic linter: `rw [Finset.sum_comm]` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: BellEmbeddings/Limit.lean:369:61: Unused tactic linter: `exact sum_joint endpoint` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: BellEmbeddings/Limit.lean:487:33: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BellEmbeddings/Limit.lean:828:15: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BellEmbeddings/Limit.lean:828:29: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3006/3041] Replayed BellEmbeddings.ForwardQuantum
+warning: BellEmbeddings/ForwardQuantum.lean:46:27: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [guardedPOVM, hp, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/ForwardQuantum.lean:155:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/ForwardQuantum.lean:166:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/ForwardQuantum.lean:167:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/ForwardQuantum.lean:231:42: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [controlledAnswer, basisDensity, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/ForwardQuantum.lean:232:42: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [controlledAnswer, basisDensity, h, Ne.symm h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/ForwardQuantum.lean:232:66: This simp argument is unused:
+  Ne.symm h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [controlledAnswer, basisDensity, Matrix.single_apply, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/ForwardQuantum.lean:258:8: automatically included section variable(s) unused in theorem `_private.BellEmbeddings.ForwardQuantum.0.BellEmbeddings.ForwardQuantum.read_copy`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/ForwardQuantum.lean:277:19: This simp argument is unused:
+  Matrix.kronecker_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [pairPOVM, guardedPOVM_entry, alice, bob]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3008/3041] Replayed BellEmbeddings.Dilation
+warning: BellEmbeddings/Dilation.lean:62:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Dilation.trace_factor_born`:
+  [DecidableEq K]
+  [DecidableEq L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq K] [DecidableEq L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Dilation.lean:119:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Dilation.padded_pureBell`:
+  [DecidableEq I]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Dilation.lean:126:37: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pureBell, pureBorn, Fintype.sum_prod_type, Fintype.sum_sum_type, tensorMatrix,
+    Matrix.fromBlocks_apply₁₁, Matrix.fromBlocks_apply₁₂, Matrix.fromBlocks_apply₂₁, Matrix.fromBlocks_apply₂₂,
+    Matrix.zero_apply, star_zero, zero_mul, mul_zero, Finset.sum_const_zero, add_zero, Matrix.submatrix_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/Dilation.lean:212:18: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BellEmbeddings/Dilation.lean:213:19: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BellEmbeddings/Dilation.lean:214:16: Variable name `y` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _y
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BellEmbeddings/Dilation.lean:215:17: Variable name `y` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _y
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BellEmbeddings/Dilation.lean:235:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Dilation.pureBell_entries`:
+  [DecidableEq I]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Dilation.lean:253:8: automatically included section variable(s) unused in theorem `_private.BellEmbeddings.Dilation.0.BellEmbeddings.Dilation.submatrix_selected`:
+  [Fintype I]
+  [Fintype U]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Fintype U] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Dilation.lean:281:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/Dilation.lean:282:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3011/3041] Replayed I3322.QuantumStrategy
+warning: vendor/I3322/QuantumStrategy.lean:1:0: 'Mathlib.Data.Complex.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Complex.Basic
+⚠ [3014/3041] Replayed I3322.PVRealization
+warning: vendor/I3322/PVRealization.lean:3:0: 'Mathlib.Data.Complex.BigOperators' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Complex.BigOperators
+warning: vendor/I3322/PVRealization.lean:101:63: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: vendor/I3322/PVRealization.lean:102:6: This simp argument is unused:
+  starRingEnd_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.conjTranspose_apply, blockDiagonal, hij, if_pos]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/PVRealization.lean:116:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: vendor/I3322/PVRealization.lean:123:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: vendor/I3322/PVRealization.lean:121:12: This simp argument is unused:
+  hbi
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Ne.symm hbi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/PVRealization.lean:142:40: This simp argument is unused:
+  Equiv.symm_apply_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [M, Matrix.reindex_apply, Matrix.conjTranspose_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/PVRealization.lean:151:58: This simp argument is unused:
+  Equiv.symm_apply_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [M, Matrix.mul_apply, Matrix.reindex_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/PVRealization.lean:488:27: This simp argument is unused:
+  h3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h1, h2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/PVRealization.lean:504:21: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/PVRealization.lean:515:6: This simp argument is unused:
+  PVChain.rightEndpoint
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [aliceSource, bobSource, aliceBlocks, bobBlocks, pProjection, qProjection, blockDiagonal, pBlock, qBlock,
+    paddedLabel]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/PVRealization.lean:476:8: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: vendor/I3322/PVRealization.lean:490:8: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: vendor/I3322/PVRealization.lean:506:6: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: vendor/I3322/PVRealization.lean:551:2: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: vendor/I3322/PVRealization.lean:572:2: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: vendor/I3322/PVRealization.lean:592:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: vendor/I3322/PVRealization.lean:710:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: vendor/I3322/PVRealization.lean:715:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: vendor/I3322/PVRealization.lean:731:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: vendor/I3322/PVRealization.lean:736:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: vendor/I3322/PVRealization.lean:859:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: vendor/I3322/PVRealization.lean:894:10: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: vendor/I3322/PVRealization.lean:941:10: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+info: vendor/I3322/PVRealization.lean:997:2: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: vendor/I3322/PVRealization.lean:1035:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: vendor/I3322/PVRealization.lean:1065:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: vendor/I3322/PVRealization.lean:1065:25: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: vendor/I3322/PVRealization.lean:1172:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: vendor/I3322/PVRealization.lean:1174:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: vendor/I3322/PVRealization.lean:1177:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: vendor/I3322/PVRealization.lean:1179:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [3020/3041] Replayed I3322.Ensemble
+warning: vendor/I3322/Ensemble.lean:103:13: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: vendor/I3322/Ensemble.lean:111:13: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: vendor/I3322/Ensemble.lean:119:13: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: vendor/I3322/Ensemble.lean:136:15: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: vendor/I3322/Ensemble.lean:147:15: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: vendor/I3322/Ensemble.lean:153:15: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: vendor/I3322/Ensemble.lean:203:10: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: vendor/I3322/Ensemble.lean:209:10: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [3021/3041] Replayed I3322.TableToPV
+warning: vendor/I3322/TableToPV.lean:41:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: vendor/I3322/TableToPV.lean:49:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: vendor/I3322/TableToPV.lean:66:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: vendor/I3322/TableToPV.lean:80:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: vendor/I3322/TableToPV.lean:92:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: vendor/I3322/TableToPV.lean:264:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3023/3041] Replayed I3322.FiniteCauchy
+warning: vendor/I3322/FiniteCauchy.lean:2:0: 'Mathlib.Data.Complex.BigOperators' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Complex.BigOperators
+✔ [3029/3041] Built QuantumInfo.ForMathlib.Tactic.Commutes.Attribute (4.4s)
+✔ [3030/3041] Built QuantumInfo.ForMathlib.IsMaximalSelfAdjoint (4.2s)
+✔ [3031/3041] Built QuantumInfo.ForMathlib.Misc (10s)
+✔ [3032/3050] Built QuantumInfo.ForMathlib.LinearEquiv (10s)
+✔ [3038/3063] Built QuantumInfo.ForMathlib.ContinuousLinearMap (10s)
+⚠ [3268/3328] Replayed I3322.ChainStationarity
+warning: vendor/I3322/ChainStationarity.lean:45:66: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: vendor/I3322/ChainStationarity.lean:45:66: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: vendor/I3322/ChainStationarity.lean:60:60: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: vendor/I3322/ChainStationarity.lean:69:64: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: vendor/I3322/ChainStationarity.lean:69:64: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: vendor/I3322/ChainStationarity.lean:88:60: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3269/3328] Replayed I3322.FiniteSpine
+warning: vendor/I3322/FiniteSpine.lean:44:20: This simp argument is unused:
+  min_eq_left (Nat.le_of_lt j.2)
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [clampIndex]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/FiniteSpine.lean:49:20: This simp argument is unused:
+  min_eq_left (Nat.succ_le_iff.mpr j.2)
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [clampIndex]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/FiniteSpine.lean:298:30: This simp argument is unused:
+  haCastNe
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [newDiag, oldDiag, newJunction, oldJunction, a, b, u, OpenChain.localObjective, haSucc, hbCast, hbSuccNe,
+    huLabel, huAmpLeft, huAmpRight, hleftNot, hmiddle, hrightNot, hmiddleAmp, hreplaceLeft]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/FiniteSpine.lean:298:56: This simp argument is unused:
+  hbSuccNe
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [newDiag, oldDiag, newJunction, oldJunction, a, b, u, OpenChain.localObjective, haCastNe, haSucc, hbCast,
+    huLabel, huAmpLeft, huAmpRight, hleftNot, hmiddle, hrightNot, hmiddleAmp, hreplaceLeft]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/FiniteSpine.lean:299:36: This simp argument is unused:
+  hleftNot
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [newDiag, oldDiag, newJunction, oldJunction, a, b, u, OpenChain.localObjective, haCastNe, haSucc, hbCast,
+    hbSuccNe, huLabel, huAmpLeft, huAmpRight, hmiddle, hrightNot, hmiddleAmp, hreplaceLeft]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/FiniteSpine.lean:299:46: This simp argument is unused:
+  hmiddle
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [newDiag, oldDiag, newJunction, oldJunction, a, b, u, OpenChain.localObjective, haCastNe, haSucc, hbCast,
+    hbSuccNe, huLabel, huAmpLeft, huAmpRight, hleftNot, hrightNot, hmiddleAmp, hreplaceLeft]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/FiniteSpine.lean:299:55: This simp argument is unused:
+  hrightNot
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [newDiag, oldDiag, newJunction, oldJunction, a, b, u, OpenChain.localObjective, haCastNe, haSucc, hbCast,
+    hbSuccNe, huLabel, huAmpLeft, huAmpRight, hleftNot, hmiddle, hmiddleAmp, hreplaceLeft]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/FiniteSpine.lean:300:4: This simp argument is unused:
+  hmiddleAmp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [newDiag, oldDiag, newJunction, oldJunction, a, b, u, OpenChain.localObjective, haCastNe, haSucc, hbCast,
+    hbSuccNe, huLabel, huAmpLeft, huAmpRight, hleftNot, hmiddle, hrightNot, hreplaceLeft]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/FiniteSpine.lean:335:13: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: vendor/I3322/FiniteSpine.lean:342:13: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: vendor/I3322/FiniteSpine.lean:350:13: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: vendor/I3322/FiniteSpine.lean:365:15: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: vendor/I3322/FiniteSpine.lean:376:15: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: vendor/I3322/FiniteSpine.lean:382:15: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: vendor/I3322/FiniteSpine.lean:428:10: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: vendor/I3322/FiniteSpine.lean:434:10: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: vendor/I3322/FiniteSpine.lean:624:33: This simp argument is unused:
+  hr0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [prefixAmplitude]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: vendor/I3322/FiniteSpine.lean:770:31: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: vendor/I3322/FiniteSpine.lean:770:27: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: vendor/I3322/FiniteSpine.lean:943:10: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: vendor/I3322/FiniteSpine.lean:951:10: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: vendor/I3322/FiniteSpine.lean:1025:2: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: vendor/I3322/FiniteSpine.lean:1040:14: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: vendor/I3322/FiniteSpine.lean:1040:14: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: vendor/I3322/FiniteSpine.lean:1039:2: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: vendor/I3322/FiniteSpine.lean:1060:39: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: vendor/I3322/FiniteSpine.lean:1065:16: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: vendor/I3322/FiniteSpine.lean:1065:16: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: vendor/I3322/FiniteSpine.lean:1060:25: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: vendor/I3322/FiniteSpine.lean:1064:4: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: vendor/I3322/FiniteSpine.lean:1060:12: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: vendor/I3322/FiniteSpine.lean:1060:21: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: vendor/I3322/FiniteSpine.lean:1060:35: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: vendor/I3322/FiniteSpine.lean:1089:26: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: vendor/I3322/FiniteSpine.lean:1103:16: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: vendor/I3322/FiniteSpine.lean:1103:16: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: vendor/I3322/FiniteSpine.lean:1155:28: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: vendor/I3322/FiniteSpine.lean:1143:4: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: vendor/I3322/FiniteSpine.lean:1155:2: Unused tactic linter: `congr 1 <;> push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: vendor/I3322/FiniteSpine.lean:1089:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: vendor/I3322/FiniteSpine.lean:1155:10: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: vendor/I3322/FiniteSpine.lean:1155:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: vendor/I3322/FiniteSpine.lean:1211:48: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: vendor/I3322/FiniteSpine.lean:1234:42: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3270/3328] Replayed I3322.EqualityExtraction
+warning: vendor/I3322/EqualityExtraction.lean:313:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: vendor/I3322/EqualityExtraction.lean:313:19: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: vendor/I3322/EqualityExtraction.lean:383:23: `IsMaxOn.localize` has been deprecated: Use `IsMaxOn.isLocalMaxOn` instead
+warning: vendor/I3322/EqualityExtraction.lean:429:19: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: vendor/I3322/EqualityExtraction.lean:437:20: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: vendor/I3322/EqualityExtraction.lean:919:35: Variable name `ht0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: vendor/I3322/EqualityExtraction.lean:963:32: Variable name `ht0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: vendor/I3322/EqualityExtraction.lean:1232:58: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: vendor/I3322/EqualityExtraction.lean:1250:60: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: vendor/I3322/EqualityExtraction.lean:1309:57: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: vendor/I3322/EqualityExtraction.lean:1315:40: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: vendor/I3322/EqualityExtraction.lean:1250:46: Unused tactic linter: `(try rfl)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: vendor/I3322/EqualityExtraction.lean:1252:49: Unused tactic linter: `(try rfl)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: vendor/I3322/EqualityExtraction.lean:1252:63: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: vendor/I3322/EqualityExtraction.lean:1256:56: Unused tactic linter: `(try rfl)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: vendor/I3322/EqualityExtraction.lean:1257:48: Unused tactic linter: `(try rfl)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: vendor/I3322/EqualityExtraction.lean:1261:44: Unused tactic linter: `(try rfl)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: vendor/I3322/EqualityExtraction.lean:1263:60: Unused tactic linter: `(try rfl)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: vendor/I3322/EqualityExtraction.lean:1275:4: Unused tactic linter: `all_goals try rfl` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: vendor/I3322/EqualityExtraction.lean:1277:4: Unused tactic linter: `all_goals
+  funext δ
+  simp only [Pi.mul_apply]
+  ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: vendor/I3322/EqualityExtraction.lean:1291:46: Unused tactic linter: `(try rfl)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: vendor/I3322/EqualityExtraction.lean:1291:60: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: vendor/I3322/EqualityExtraction.lean:1295:54: Unused tactic linter: `(try rfl)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: vendor/I3322/EqualityExtraction.lean:1295:68: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: vendor/I3322/EqualityExtraction.lean:1300:46: Unused tactic linter: `(try rfl)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: vendor/I3322/EqualityExtraction.lean:1309:43: Unused tactic linter: `(try rfl)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: vendor/I3322/EqualityExtraction.lean:1315:26: Unused tactic linter: `(try rfl)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: vendor/I3322/EqualityExtraction.lean:1317:54: Unused tactic linter: `(try rfl)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: vendor/I3322/EqualityExtraction.lean:1252:49: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: vendor/I3322/EqualityExtraction.lean:1252:63: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: vendor/I3322/EqualityExtraction.lean:1278:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: vendor/I3322/EqualityExtraction.lean:1279:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: vendor/I3322/EqualityExtraction.lean:1280:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: vendor/I3322/EqualityExtraction.lean:1291:46: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: vendor/I3322/EqualityExtraction.lean:1291:60: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: vendor/I3322/EqualityExtraction.lean:1295:54: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: vendor/I3322/EqualityExtraction.lean:1295:68: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: vendor/I3322/EqualityExtraction.lean:1256:52: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: vendor/I3322/EqualityExtraction.lean:1256:66: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: vendor/I3322/EqualityExtraction.lean:1257:44: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: vendor/I3322/EqualityExtraction.lean:1257:58: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: vendor/I3322/EqualityExtraction.lean:1261:40: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: vendor/I3322/EqualityExtraction.lean:1261:54: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: vendor/I3322/EqualityExtraction.lean:1263:56: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: vendor/I3322/EqualityExtraction.lean:1263:70: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: vendor/I3322/EqualityExtraction.lean:1300:42: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: vendor/I3322/EqualityExtraction.lean:1300:56: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: vendor/I3322/EqualityExtraction.lean:1309:39: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: vendor/I3322/EqualityExtraction.lean:1309:53: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: vendor/I3322/EqualityExtraction.lean:1315:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: vendor/I3322/EqualityExtraction.lean:1315:36: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: vendor/I3322/EqualityExtraction.lean:1317:50: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: vendor/I3322/EqualityExtraction.lean:1317:64: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: vendor/I3322/EqualityExtraction.lean:1414:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: vendor/I3322/EqualityExtraction.lean:1470:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: vendor/I3322/EqualityExtraction.lean:1573:23: `IsMaxOn.localize` has been deprecated: Use `IsMaxOn.isLocalMaxOn` instead
+warning: vendor/I3322/EqualityExtraction.lean:1598:19: Unused tactic linter: `rfl` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: vendor/I3322/EqualityExtraction.lean:1608:19: Unused tactic linter: `rfl` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: vendor/I3322/EqualityExtraction.lean:1612:19: Unused tactic linter: `rfl` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: vendor/I3322/EqualityExtraction.lean:1622:17: Unused tactic linter: `rfl` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: vendor/I3322/EqualityExtraction.lean:1598:19: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: vendor/I3322/EqualityExtraction.lean:1608:19: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: vendor/I3322/EqualityExtraction.lean:1612:19: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: vendor/I3322/EqualityExtraction.lean:1622:17: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: vendor/I3322/EqualityExtraction.lean:1594:15: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: vendor/I3322/EqualityExtraction.lean:1597:66: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: vendor/I3322/EqualityExtraction.lean:1607:62: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: vendor/I3322/EqualityExtraction.lean:1611:62: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: vendor/I3322/EqualityExtraction.lean:1621:53: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: vendor/I3322/EqualityExtraction.lean:1642:23: `IsMaxOn.localize` has been deprecated: Use `IsMaxOn.isLocalMaxOn` instead
+warning: vendor/I3322/EqualityExtraction.lean:1934:40: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: vendor/I3322/EqualityExtraction.lean:1937:40: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: vendor/I3322/EqualityExtraction.lean:1986:40: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: vendor/I3322/EqualityExtraction.lean:1989:40: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: vendor/I3322/EqualityExtraction.lean:2014:4: Try `simp at this` instead of `simpa using this`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: vendor/I3322/EqualityExtraction.lean:2016:4: Try `simp at this` instead of `simpa using this`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: vendor/I3322/EqualityExtraction.lean:2197:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: vendor/I3322/EqualityExtraction.lean:2209:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+⚠ [3271/3328] Replayed BellEmbeddings.ClassicalInverse
+warning: BellEmbeddings/ClassicalInverse.lean:23:28: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [refresh, Readout.selectClassical]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/ClassicalInverse.lean:24:19: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [refresh, Readout.selectClassical, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/ClassicalInverse.lean:51:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Crossing.answerAt_table`:
+  [Fintype S]
+  [DecidableEq S]
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype S] [DecidableEq S] [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/ClassicalInverse.lean:55:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Crossing.answerAt_measurable`:
+  [Fintype S]
+  [DecidableEq S]
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype S] [DecidableEq S] [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/ClassicalInverse.lean:65:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Crossing.answerAt_local`:
+  [Fintype S]
+  [DecidableEq S]
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype S] [DecidableEq S] [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/ClassicalInverse.lean:86:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/ClassicalInverse.lean:111:15: `mul_le_one₀` has been deprecated: No replacement, use constituent lemmas from proof.
+warning: BellEmbeddings/ClassicalInverse.lean:112:15: `mul_le_one₀` has been deprecated: No replacement, use constituent lemmas from proof.
+warning: BellEmbeddings/ClassicalInverse.lean:115:29: `mul_le_one₀` has been deprecated: No replacement, use constituent lemmas from proof.
+warning: BellEmbeddings/ClassicalInverse.lean:222:54: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [push, hg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/ClassicalInverse.lean:402:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Crossing.coupledK_table`:
+  [Fintype S]
+  [DecidableEq S]
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype S] [DecidableEq S] [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/ClassicalInverse.lean:409:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Crossing.coupledK_measurable`:
+  [Fintype S]
+  [DecidableEq S]
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype S] [DecidableEq S] [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/ClassicalInverse.lean:441:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/ClassicalInverse.lean:448:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/ClassicalInverse.lean:463:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/ClassicalInverse.lean:481:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/ClassicalInverse.lean:501:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/ClassicalInverse.lean:496:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Crossing.physicalReadout_pair`:
+  [Fintype X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/ClassicalInverse.lean:527:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/ClassicalInverse.lean:584:31: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: BellEmbeddings/ClassicalInverse.lean:586:31: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: BellEmbeddings/ClassicalInverse.lean:597:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/ClassicalInverse.lean:652:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Crossing.exists_path_at`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/ClassicalInverse.lean:703:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/ClassicalInverse.lean:775:43: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: BellEmbeddings/ClassicalInverse.lean:776:43: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: BellEmbeddings/ClassicalInverse.lean:764:14: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [tag, fx, gy, hus, hvt, a, b, decodeTuple]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/ClassicalInverse.lean:801:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/ClassicalInverse.lean:823:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Crossing.classical_bell_nonempty`:
+  [Nonempty X]
+  [Nonempty Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty X] [Nonempty Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3272/3328] Replayed BellEmbeddings.QuantumInverse
+warning: BellEmbeddings/QuantumInverse.lean:267:10: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: BellEmbeddings/QuantumInverse.lean:271:10: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: BellEmbeddings/QuantumInverse.lean:257:29: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: BellEmbeddings/QuantumInverse.lean:257:29: Unused tactic linter: `apply push_irrel` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: BellEmbeddings/QuantumInverse.lean:418:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Crossing.quantum_bell_nonempty`:
+  [Fintype X]
+  [Fintype Y]
+  [Nonempty X]
+  [Nonempty Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype X] [Fintype Y] [Nonempty X] [Nonempty Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/QuantumInverse.lean:457:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Crossing.iota_weighted_formula`:
+  [Nonempty X]
+  [Nonempty Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty X] [Nonempty Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3273/3328] Replayed BellEmbeddings.Reduction
+warning: BellEmbeddings/Reduction.lean:20:8: automatically included section variable(s) unused in theorem `BellEmbeddings.Network.withPrivate_inl`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Reduction.lean:22:8: automatically included section variable(s) unused in theorem `BellEmbeddings.Network.withPrivate_inr`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Reduction.lean:46:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Reduction.privateLocal_measurable`:
+  [Fintype V]
+  [Fintype S]
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [Fintype S] [DecidableEq S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Reduction.lean:58:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Reduction.privateLocal_split`:
+  [Fintype V]
+  [Fintype S]
+  [DecidableEq S]
+  [(s : S ⊕ V) → MeasurableSpace (Ω s)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [Fintype S] [DecidableEq S] [(s : S ⊕ V) → MeasurableSpace (Ω s)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Reduction.lean:76:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/Reduction.lean:92:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/Reduction.lean:97:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/Reduction.lean:107:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/Reduction.lean:143:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3775/3823] Replayed BellEmbeddings.Forest
+warning: BellEmbeddings/Forest.lean:42:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Forest.RowLaminar.mono`:
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Forest.lean:89:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Forest.earlier_row_disjoint`:
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Forest.lean:115:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Forest.agrees_refl`:
+  [Fintype V]
+  [DecidableEq V]
+  [(v : V) → Fintype (O v)]
+  [(v : V) → DecidableEq (O v)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] [(v : V) → Fintype (O v)] [(v : V) → DecidableEq (O v)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Forest.lean:117:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Forest.agrees_iff_of_agrees`:
+  [Fintype V]
+  [DecidableEq V]
+  [(v : V) → Fintype (O v)]
+  [(v : V) → DecidableEq (O v)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] [(v : V) → Fintype (O v)] [(v : V) → DecidableEq (O v)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Forest.lean:151:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Forest.agrees_update_insert`:
+  [Fintype V]
+  [(v : V) → Fintype (O v)]
+  [(v : V) → DecidableEq (O v)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [(v : V) → Fintype (O v)] [(v : V) → DecidableEq (O v)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Forest.lean:254:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Forest.priority_inj`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Forest.lean:263:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Forest.card_le_of_priority_lt`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Forest.lean:280:8: automatically included section variable(s) unused in theorem `BellEmbeddings.Forest.mem_before`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Forest.lean:315:28: `Nat.lt.step` has been deprecated: Use `Nat.lt_succ_of_lt` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.step` to `Nat.lt_succ_of_lt x`).
+warning: BellEmbeddings/Forest.lean:406:19: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BellEmbeddings/Forest.lean:410:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Forest.resolve_at`:
+  [Fintype V]
+  [DecidableEq V]
+  [(v : V) → Fintype (O v)]
+  [(v : V) → DecidableEq (O v)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] [(v : V) → Fintype (O v)] [(v : V) → DecidableEq (O v)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Forest.lean:426:28: This simp argument is unused:
+  ite_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [observed, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/Forest.lean:452:35: This simp argument is unused:
+  ite_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [observed, hw]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/Forest.lean:458:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Forest.agrees_observed`:
+  [(v : V) → Fintype (O v)]
+  [(v : V) → DecidableEq (O v)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [(v : V) → Fintype (O v)] [(v : V) → DecidableEq (O v)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Forest.lean:603:8: automatically included section variable(s) unused in theorem `BellEmbeddings.Forest.mem_below`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Forest.lean:606:8: automatically included section variable(s) unused in theorem `BellEmbeddings.Forest.mem_strictBelow`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Forest.lean:609:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Forest.row_mem_nodes`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Forest.lean:612:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Forest.laminar_nodes`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Forest.lean:862:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/Forest.lean:900:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/Forest.lean:969:8: automatically included section variable(s) unused in theorem `_private.BellEmbeddings.Forest.0.BellEmbeddings.Forest.absent_eq`:
+  [(v : V) → DecidableEq (O v)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [(v : V) → DecidableEq (O v)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Forest.lean:985:8: automatically included section variable(s) unused in theorem `_private.BellEmbeddings.Forest.0.BellEmbeddings.Forest.identity_parts`:
+  [(v : V) → DecidableEq (O v)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [(v : V) → DecidableEq (O v)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Forest.lean:1056:8: automatically included section variable(s) unused in theorem `_private.BellEmbeddings.Forest.0.BellEmbeddings.Forest.four_rect`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Forest.lean:1138:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Forest.sourceSeparated_iff_network`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Forest.lean:1162:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Forest.reduced_row_nonempty`:
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3784/3823] Replayed BellEmbeddings.Algebraic
+warning: BellEmbeddings/Algebraic.lean:24:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/Algebraic.lean:25:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/Algebraic.lean:551:12: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BellEmbeddings/Algebraic.lean:552:10: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BellEmbeddings/Algebraic.lean:552:12: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BellEmbeddings/Algebraic.lean:633:65: This simp argument is unused:
+  val_fromNat
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [allZero, List.all_eq_true, List.mem_range, eq_spec, val_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/Algebraic.lean:665:10: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BellEmbeddings/Algebraic.lean:720:51: This simp argument is unused:
+  hb.1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [val_add, val_opp, b, hb, ← sub_eq_add_neg, hb.2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/Algebraic.lean:720:56: This simp argument is unused:
+  hb.2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [val_add, val_opp, b, hb, ← sub_eq_add_neg, hb.1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/Algebraic.lean:782:31: This simp argument is unused:
+  hb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [val_fromNat, z]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/Algebraic.lean:795:17: `if_true` has been deprecated: Use `ite_true` instead
+warning: BellEmbeddings/Algebraic.lean:799:36: `if_false` has been deprecated: Use `ite_false` instead
+warning: BellEmbeddings/Algebraic.lean:817:43: `if_true` has been deprecated: Use `ite_true` instead
+warning: BellEmbeddings/Algebraic.lean:823:62: `if_false` has been deprecated: Use `ite_false` instead
+warning: BellEmbeddings/Algebraic.lean:839:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/Algebraic.lean:916:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Algebraic.Raw.represents_unique`:
+  [Fintype V]
+  [DecidableEq V]
+  [(v : V) → Fintype (O v)]
+  [(v : V) → DecidableEq (O v)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] [(v : V) → Fintype (O v)] [(v : V) → DecidableEq (O v)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Algebraic.lean:983:7: `Polynomial.finite_setOf_isRoot` has been deprecated: Use `Polynomial.finite_setOfPred_isRoot` instead
+⚠ [3785/3823] Replayed BellEmbeddings.ReadoutPaper
+warning: BellEmbeddings/ReadoutPaper.lean:26:65: Try `simp at he` instead of `simpa using he`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: BellEmbeddings/ReadoutPaper.lean:14:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Readout.exists_endpoint_order`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/ReadoutPaper.lean:39:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/ReadoutPaper.lean:50:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Readout.discord_supportLabels`:
+  [Fintype V]
+  [DecidableEq V]
+  [(v : V) → Fintype (O v)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] [(v : V) → Fintype (O v)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/ReadoutPaper.lean:75:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Readout.extendClabel_path`:
+  [Fintype V]
+  [(v : V) → Fintype (O v)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [(v : V) → Fintype (O v)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/ReadoutPaper.lean:78:21: This simp argument is unused:
+  pathVertex_mem
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [extendClabel, supportLabels, pathVertex]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3789/3823] Replayed BellEmbeddings.ForestSharedSeed
+warning: BellEmbeddings/ForestSharedSeed.lean:39:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/ForestSharedSeed.lean:68:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/ForestSharedSeed.lean:69:4: Try `simp at hs` instead of `simpa using hs`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: BellEmbeddings/ForestSharedSeed.lean:63:6: This simp argument is unused:
+  Fintype.card_subtype_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [J, Module.finrank_fintype_fun_eq_card, Fintype.card_subtype_compl]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3790/3823] Replayed BellEmbeddings.DilationMulti
+warning: BellEmbeddings/DilationMulti.lean:19:0: automatically included section variable(s) unused in theorem `BellEmbeddings.DilationMulti.gate_hermitian`:
+  [Fintype O]
+  [Fintype K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype O] [Fintype K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/DilationMulti.lean:24:0: automatically included section variable(s) unused in theorem `BellEmbeddings.DilationMulti.gate_mul`:
+  [Fintype O]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype O] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/DilationMulti.lean:37:0: automatically included section variable(s) unused in theorem `BellEmbeddings.DilationMulti.gate_sum`:
+  [Fintype K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/DilationMulti.lean:51:0: automatically included section variable(s) unused in theorem `BellEmbeddings.DilationMulti.sqrt_sq`:
+  [DecidableEq O]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq O] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/DilationMulti.lean:113:38: This simp argument is unused:
+  G
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h, spread]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/DilationMulti.lean:119:0: automatically included section variable(s) unused in theorem `BellEmbeddings.DilationMulti.block_gate`:
+  [Fintype I]
+  [Fintype O]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Fintype O] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/DilationMulti.lean:187:0: automatically included section variable(s) unused in theorem `BellEmbeddings.DilationMulti.padded`:
+  [DecidableEq I]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/DilationMulti.lean:257:0: automatically included section variable(s) unused in theorem `BellEmbeddings.DilationMulti.Strategy.reindex_law`:
+  [DecidableEq A]
+  [DecidableEq B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] [DecidableEq B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/DilationMulti.lean:280:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/DilationMulti.lean:281:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/DilationMulti.lean:301:0: automatically included section variable(s) unused in theorem `BellEmbeddings.DilationMulti.Strategy.law_mem_Cq`:
+  [DecidableEq A]
+  [DecidableEq B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] [DecidableEq B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3793/3823] Replayed BellEmbeddings.ClassicalBound
+warning: BellEmbeddings/ClassicalBound.lean:26:16: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: BellEmbeddings/ClassicalBound.lean:36:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/ClassicalBound.lean:43:11: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: BellEmbeddings/ClassicalBound.lean:50:51: `if_true` has been deprecated: Use `ite_true` instead
+warning: BellEmbeddings/ClassicalBound.lean:59:26: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: BellEmbeddings/ClassicalBound.lean:60:46: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: BellEmbeddings/ClassicalBound.lean:103:19: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: BellEmbeddings/ClassicalBound.lean:108:14: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: BellEmbeddings/ClassicalBound.lean:111:24: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: BellEmbeddings/ClassicalBound.lean:114:27: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: BellEmbeddings/ClassicalBound.lean:141:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/ClassicalBound.lean:185:0: automatically included section variable(s) unused in theorem `BellEmbeddings.ClassicalBound.kernel_measurable`:
+  [Fintype S]
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype S] [DecidableEq S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/ClassicalBound.lean:188:0: automatically included section variable(s) unused in theorem `BellEmbeddings.ClassicalBound.kernel_norm_le`:
+  [Fintype S]
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype S] [DecidableEq S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/ClassicalBound.lean:207:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/ClassicalBound.lean:223:22: Variable name `p` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _p
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BellEmbeddings/ClassicalBound.lean:234:27: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: BellEmbeddings/ClassicalBound.lean:261:13: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: BellEmbeddings/ClassicalBound.lean:270:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/ClassicalBound.lean:281:45: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+warning: BellEmbeddings/ClassicalBound.lean:302:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [3794/3823] Built QuantumInfo.ForMathlib.Tactic.Commutes (15s)
+✔ [3795/3823] Built QuantumInfo.ForMathlib.Matrix (26s)
+✔ [3796/3823] Built QuantumInfo.ForMathlib.Isometry (31s)
+✔ [3797/3823] Built QuantumInfo.ForMathlib.Majorization (35s)
+✔ [3798/3823] Built QuantumInfo.ForMathlib.HermitianMat.Basic (37s)
+✔ [3799/3823] Built QuantumInfo.ForMathlib.HermitianMat.Reindex (9.1s)
+✔ [3800/3823] Built QuantumInfo.ForMathlib.HermitianMat.Trace (8.9s)
+✔ [3801/3823] Built QuantumInfo.ForMathlib.HermitianMat.Order (15s)
+✔ [3802/3823] Built QuantumInfo.ForMathlib.HermitianMat.CompoundMatrix (7.1s)
+✔ [3803/3823] Built QuantumInfo.ForMathlib.HermitianMat.NonSingular (8.7s)
+✔ [3804/3823] Built QuantumInfo.ForMathlib.HermitianMat.Inner (11s)
+✔ [3805/3823] Built QuantumInfo.ForMathlib.HermitianMat.Unitary (9.0s)
+✔ [3806/3823] Built QuantumInfo.ForMathlib.MatrixNorm.TraceNorm (27s)
+⚠ [3807/3823] Built QuantumInfo.ForMathlib.HermitianMat.CFC (38s)
+warning: vendor/QuantumInfo/ForMathlib/HermitianMat/CFC.lean:137:16: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3808/3823] Built QuantumInfo.ForMathlib.HermitianMat.Proj (34s)
+warning: vendor/QuantumInfo/ForMathlib/HermitianMat/Proj.lean:140:84: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [3809/3823] Built QuantumInfo.ForMathlib.HermitianMat.Sqrt (15s)
+✔ [3810/3823] Built QuantumInfo.ForMathlib.HermitianMat.LogExp (44s)
+✔ [3811/3823] Built QuantumInfo.ForMathlib.HermitianMat.Rpow (22s)
+✔ [3812/3823] Built QuantumInfo.ForMathlib.HermitianMat.Schatten (14s)
+⚠ [3813/3823] Built I3322.OperatorReduction (39s)
+warning: vendor/I3322/OperatorReduction.lean:6:0: 'Mathlib.Data.Complex.BigOperators' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Complex.BigOperators
+warning: vendor/I3322/OperatorReduction.lean:137:10: This simp argument is unused:
+  Matrix.conjTranspose_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.one_apply, eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/OperatorReduction.lean:137:56: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.conjTranspose_apply, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/OperatorReduction.lean:181:19: This simp argument is unused:
+  Matrix.kronecker_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [bornNumerator, stateVector, tensorOperator, dotProduct, Matrix.mulVec, Pi.star_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/OperatorReduction.lean:420:10: This simp argument is unused:
+  Matrix.conjTranspose_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.one_apply, eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/OperatorReduction.lean:420:56: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.conjTranspose_apply, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/OperatorReduction.lean:428:10: This simp argument is unused:
+  Matrix.conjTranspose_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.one_apply, eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/OperatorReduction.lean:428:56: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.conjTranspose_apply, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/OperatorReduction.lean:525:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: vendor/I3322/OperatorReduction.lean:568:45: This simp argument is unused:
+  hj
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [PLabel.value]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/OperatorReduction.lean:678:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: vendor/I3322/OperatorReduction.lean:761:54: This simp argument is unused:
+  hi
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [SpectralLabel.value]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/OperatorReduction.lean:767:54: This simp argument is unused:
+  hj
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [SpectralLabel.value]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/OperatorReduction.lean:1018:8: This simp argument is unused:
+  Matrix.mul_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.smul_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/OperatorReduction.lean:1018:25: This simp argument is unused:
+  Matrix.smul_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.mul_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/OperatorReduction.lean:1033:8: This simp argument is unused:
+  Matrix.mul_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.smul_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/OperatorReduction.lean:1033:25: This simp argument is unused:
+  Matrix.smul_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.mul_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/OperatorReduction.lean:1049:12: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hc, hd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/OperatorReduction.lean:1049:39: This simp argument is unused:
+  hd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.diagonal_apply, hc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/OperatorReduction.lean:1051:12: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/OperatorReduction.lean:1052:10: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hij]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/OperatorReduction.lean:1068:12: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hc, hd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/OperatorReduction.lean:1068:39: This simp argument is unused:
+  hd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.diagonal_apply, hc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/OperatorReduction.lean:1070:12: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/OperatorReduction.lean:1071:10: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hij]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/OperatorReduction.lean:1175:17: This simp argument is unused:
+  Matrix.smul_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [X, Matrix.mul_smul, Matrix.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/OperatorReduction.lean:1175:34: This simp argument is unused:
+  Matrix.mul_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [X, Matrix.smul_mul, Matrix.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/OperatorReduction.lean:1184:17: This simp argument is unused:
+  Matrix.smul_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [X, Matrix.mul_smul, Matrix.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/OperatorReduction.lean:1184:34: This simp argument is unused:
+  Matrix.mul_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [X, Matrix.smul_mul, Matrix.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/OperatorReduction.lean:1230:17: This simp argument is unused:
+  Matrix.smul_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [X, Matrix.mul_smul, Matrix.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/OperatorReduction.lean:1230:34: This simp argument is unused:
+  Matrix.mul_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [X, Matrix.smul_mul, Matrix.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/OperatorReduction.lean:1239:17: This simp argument is unused:
+  Matrix.smul_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [X, Matrix.mul_smul, Matrix.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/OperatorReduction.lean:1239:34: This simp argument is unused:
+  Matrix.mul_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [X, Matrix.smul_mul, Matrix.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/OperatorReduction.lean:1337:51: This simp argument is unused:
+  Matrix.mul_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/OperatorReduction.lean:1353:16: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.smul_apply, hij]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/OperatorReduction.lean:1355:14: This simp argument is unused:
+  Matrix.smul_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/OperatorReduction.lean:1379:49: This simp argument is unused:
+  Matrix.mul_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/OperatorReduction.lean:1395:16: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.smul_apply, hij]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: vendor/I3322/OperatorReduction.lean:1397:14: This simp argument is unused:
+  Matrix.smul_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [3814/3823] Built I3322.MainTheorems (27s)
+⚠ [3815/3823] Built BellEmbeddings.I3322Bridge (25s)
+warning: BellEmbeddings/I3322Bridge.lean:28:63: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [effect]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/I3322Bridge.lean:133:8: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+⚠ [3816/3823] Built BellEmbeddings.NetworkLimits (17s)
+warning: BellEmbeddings/NetworkLimits.lean:20:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: BellEmbeddings/NetworkLimits.lean:26:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: BellEmbeddings/NetworkLimits.lean:223:0: automatically included section variable(s) unused in theorem `BellEmbeddings.NetworkLimits.continuous_pushLocal`:
+  [(v : V) → Fintype (U v)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [(v : V) → Fintype (U v)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/NetworkLimits.lean:262:0: automatically included section variable(s) unused in theorem `BellEmbeddings.NetworkLimits.pushLocal_entry`:
+  [(v : V) → Fintype (U v)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [(v : V) → Fintype (U v)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/NetworkLimits.lean:277:0: automatically included section variable(s) unused in theorem `BellEmbeddings.NetworkLimits.exactPadding_preserves`:
+  [DecidableEq V]
+  [Fintype V]
+  [(v : V) → Fintype (O v)]
+  [(v : V) → Fintype (U v)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] [Fintype V] [(v : V) → Fintype (O v)] [(v : V) → Fintype (U v)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/NetworkLimits.lean:351:0: automatically included section variable(s) unused in theorem `BellEmbeddings.NetworkLimits.isBehavior_of_mem_Cqa`:
+  [Fintype X]
+  [Fintype Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype X] [Fintype Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/NetworkLimits.lean:394:63: This simp argument is unused:
+  mul_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ok, uniform, pow_two, div_eq_mul_inv, mul_assoc, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3817/3823] Built BellEmbeddings.Classification (56s)
+warning: BellEmbeddings/Classification.lean:80:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/Classification.lean:188:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BellEmbeddings/Classification.lean:223:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BellEmbeddings/Classification.lean:232:37: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Fintype.sum_prod_type, ha, hb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/Classification.lean:232:55: This simp argument is unused:
+  ha
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Fintype.sum_prod_type, Fintype.sum_bool, hb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/Classification.lean:232:58: This simp argument is unused:
+  hb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Fintype.sum_prod_type, Fintype.sum_bool, ha]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BellEmbeddings/Classification.lean:394:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Classification.CHSH.reduced_source_maximal`:
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/Classification.lean:431:0: automatically included section variable(s) unused in theorem `BellEmbeddings.Classification.CHSH.four_outputs`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3818/3823] Built BellEmbeddings.NonclosureApplications (28s)
+warning: BellEmbeddings/NonclosureApplications.lean:31:0: automatically included section variable(s) unused in theorem `BellEmbeddings.NonclosureApplications.frame_exists`:
+  [DecidableEq Src]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Src] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [3819/3823] Built BellEmbeddings.FourTriplesExample (28s)
+⚠ [3820/3823] Built BellEmbeddings.ClassificationStatement (4.4s)
+warning: BellEmbeddings/ClassificationStatement.lean:40:11: Variable name `O` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _O
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3821/3823] Built BellEmbeddings.FixedEncoding (4.6s)
+warning: BellEmbeddings/FixedEncoding.lean:202:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: BellEmbeddings/FixedEncoding.lean:202:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: BellEmbeddings/FixedEncoding.lean:202:30: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: BellEmbeddings/FixedEncoding.lean:206:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: BellEmbeddings/FixedEncoding.lean:206:20: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: BellEmbeddings/FixedEncoding.lean:206:30: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: BellEmbeddings/FixedEncoding.lean:208:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: BellEmbeddings/FixedEncoding.lean:208:18: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: BellEmbeddings/FixedEncoding.lean:177:8: automatically included section variable(s) unused in theorem `_private.BellEmbeddings.FixedEncoding.0.BellEmbeddings.FixedEncoding.table_entry`:
+  [DecidableEq Src]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Src] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BellEmbeddings/FixedEncoding.lean:210:8: automatically included section variable(s) unused in theorem `_private.BellEmbeddings.FixedEncoding.0.BellEmbeddings.FixedEncoding.valid_tableMap`:
+  [DecidableEq Src]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Src] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [3822/3823] Built BellEmbeddings.PaperMain (4.2s)
+Build completed successfully (3823 jobs).
