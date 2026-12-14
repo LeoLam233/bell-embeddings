@@ -1,77 +1,41 @@
-# Independent source-level semantic audit
+# Correspondence between the paper and the Lean proofs
 
-## Audited sources
+The table links the results in the [paper](../paper/bell-embeddings.pdf) to declarations in the `BellEmbeddings` namespace. The [full list](release-roots.txt) gives the module and qualified name of each of the 69 declarations checked in the [verification run](validation/VALIDATION.md).
 
-The mathematical reference is the published v1.0.0 manuscript (tag at
-`93de64500772bf5409a29a0cd3fd904827f9d7bc`). The development branch starts
-at `d3b54776ef3a1ce6013cd0037660f438398ecaa3`, whose TeX differs from the
-published tag only by the seven-line disclosure before the bibliography.
-The original paper files are retained exactly as in that development base.
-The independently compared PSER reconstruction and three adversarial audit
-rounds use a distinct frozen pair. No PSER or review claim substitutes for
-Lean proof checking.
+| Manuscript result | Representative Lean declarations |
+| --- | --- |
+| Theorem 1.1, four-way classification | [`PaperMain.classification`](BellEmbeddings/PaperMain.lean), [`ClassificationStatement.classification_proved_implications`](BellEmbeddings/ClassificationStatement.lean) |
+| §§1–2, source reduction, forest simulation and common-seed bound | [`CH_reduced_eq`, `QH_reduced_eq`](BellEmbeddings/Reduction.lean), [`Forest.raw_forest_simulation`](BellEmbeddings/Forest.lean), [`Forest.conditional_common_seed_card_bound`](BellEmbeddings/ForestSharedSeed.lean) |
+| §3, classical and quantum readout from one share | [`Readout.classical_paper_readout`, `Readout.quantum_paper_readout`](BellEmbeddings/ReadoutPaper.lean) |
+| §4, robust Bell embedding and its image, closure and distance corollary | [`Crossing.iota_isometry`](BellEmbeddings/Crossing.lean), [`Crossing.robust_bell_embedding`, `Crossing.iota_mem_closure_QH_iff`, `Crossing.quantum_distance_bounds`](BellEmbeddings/QuantumInverse.lean), [`Crossing.iota_mem_CH_iff`, `Crossing.classical_distance_bounds`](BellEmbeddings/ClassicalInverse.lean) |
+| §§5.1–5.2, finite-output separation, nonclosedness and dimension divergence | [`Classification.CHSH.raw_network_witness`](BellEmbeddings/Classification.lean), [`Classification.CHSH.four_triples_example`](BellEmbeddings/FourTriplesExample.lean), [`NonclosureApplications.Frame.five_witness`, `NonclosureApplications.Frame.nine_witness`](BellEmbeddings/NonclosureApplications.lean), [`QuantumCompactness.largestShare_tendsto_atTop`](BellEmbeddings/Compactness.lean) |
+| §5.3, exact algebraic decision problem | [`Algebraic.Raw.laminar_closure_membership_decidesOn`](BellEmbeddings/Algebraic.lean), [`FixedEncoding.fixed_crossing_reduction`](BellEmbeddings/FixedEncoding.lean), [`PaperMain.fixed_membership_iff_laminar`](BellEmbeddings/PaperMain.lean) |
+| Appendix A, five-setting algebraic endpoint and its approximants | [`FiveLimit.table_coordinate_tendsto`, `FiveLimit.endpoint_not_in_Cq`, `FiveLimit.coordinates_mem_quadratic`](BellEmbeddings/Limit.lean) |
 
-| Reference pair | TeX SHA-256 | PDF SHA-256 |
-| --- | --- | --- |
-| v1.0.0 | `df9f336b37c621a3e920b2c14295d8fc2110ac15dc654841814dd9131346d659` | `fe1ac2d8b45edd3ff02d6fb95617886a8fd3d76e216f5c039a1739c2dce13923` |
-| Development base | `1eb5466912b76c70a6540486ae32b29cee17ef734de5ac7776f61a65870ff4e5` | `e22a3581e9e6ea8290ab67083cdc1bb97c32867bbe5398993a39ac41f1dd784d` |
-| Frozen PSER and adversarial audit pair | `eab6273c1fac188fde83ee4201969ee213c1eb656068cb4b994c4c18a12b3724` | `ce2bf06a81a9851254afcabe6c15c320c8f7e71ee8313f1c66ae8941a3686138` |
+## Source reduction and forest simulation
 
-The independent final scope audit checked `BellEmbeddings/PaperMain.lean`
-at SHA-256 `a6dd0072b9bb171a94ab39d29748ca6f6f98c0cb5ae0b447a560286e5e837ff6`.
-It checked all 69 distinct root names in `release-roots.txt` (23 entry
-modules, with all 70 included local Lean source files in their transitive
-source closure: 27 Bell, 19 I3322, 24 QuantumInfo). None of these imports
-recursive FMS, KMS, Artin or machine-compilation extensions.
+Laminarity is tested on reduced source supports. The equalities, witnesses and decision problems refer to the original network. Reduction preserves both the classical set, with arbitrary measurable source spaces, and the finite-dimensional quantum set. The formal statements allow an empty party set, empty, repeated or contained source supports, and isolated parties.
 
-## Statement-by-statement checks
+In the laminar case, both sets are characterized by the forest equations, or equivalently by all source-separated independences. For $n$ conditional rows and $b$ possible block outputs, one local common seed needs at most $1+n(b-1)$ support points, including when some rows have zero mass. A source may carry the product of several such seeds.
 
-- **Original hypergraph and scope.** Laminarity is tested on reduced source
-  supports, while every set equality, separating example, and decision problem
-  is on the original parties, sources, and copies. Source reduction preserves
-  both sets. Equality covers arbitrary measurable classical source spaces and
-  all finite-dimensional quantum realizations. Empty party sets and replicated,
-  contained, or isolated sources are not ruled out.
-- **Forest and exact algorithms.** Both models equal the loci given by forest
-  equations and by all source-separated independences. The local common seed
-  lemma explicitly gives one seed with at most \(1+n(b-1)\) support points for
-  (n) conditional rows and (b) block outputs, including zero-mass rows.
-  It is a local cardinality bound, not a bound on the product of all seeds
-  carried by one source. The laminar exact membership algorithm is an
-  ordinary partial-recursive machine total on valid codes, not a claim of
-  primitive recursive bounded-time decision.
-- **Readouts and embedding.** The paper's two readouts hold with a fixed
-  choice of readout for a strategy, on prescribed paths. Setting sources
-  may overlap and reporters may coincide. Zero-probability conditionals
-  are covered by a valid completion. Both robustness estimates use one
-  comparison behavior and retain (kappa=|S|+|T|+1) and
-  (K=4(|S|+|T|)-2). Neither is asserted optimal. The weighted embedding,
-  exact isometry, classical/quantum/closure tests and distance bounds are
-  checked; the input need not be nonsignaling.
-- **Consequences and Appendix A.** The classical separation and four-output
-  example, and the extension with an additional spanning source, retain
-  their explicit witnesses. The 25-output quadratic-field witness and the
-  nine-output witness preserve nonattainment and divergence of the maximum
-  source share dimension along **every** realizing sequence. The 25-output
-  case retains the exact five-setting table and its quadratic coordinates.
-  The nine-output case uses the actual supplied I3322 proof and its
-  bridge to all finite-dimensional mixed-state POVM strategies.
-- **Exact input and external boundary.** Valid codes are exact real
-  algebraic conditional probability tables, not floating-point samples
-  and not promised quantum, synchronous, or nonsignaling. The original
-  network query is membership in `closure (QH H O)` for each fixed nonempty
-  finite alphabet family and every coordinate enumeration. The fixed
-  reduction preserves validity and exact membership, with a common
-  square alphabet of (m^2) at all parties on the hard side.
-  `PaperMain.FMS1_1_Cqa` is precisely the Cqa portion of the paper's
-  FMS Theorem 1.1 citation, stated with one threshold followed by four
-  independent fixed sizes. The pure-state/PVM representation is proved
-  equivalent to the Bell representation used here. Only nonlaminar
-  undecidability, including its use to close the four-way equivalence,
-  invokes the explicit parameter. The uniform threshold is chosen before
-  even the network types and the network itself.
+## Readout and robust embedding
 
-These findings are about the exact scope of the declared theorems.
-Compilation, transitive axioms, and the separate fresh replay must be
-read from their corresponding receipts; the literature parameter is
-not proved by those receipts.
+For each strategy the readout is fixed on the prescribed paths. Setting sources can overlap, and the same party can report both settings. A valid completion supplies the conditionals at zero-probability events.
+
+Write $k=|S|$ and $\ell=|T|$ for the numbers of recipients of the setting sources. A single comparison behavior gives both bounds, with $\kappa=k+\ell+1$ and $K=4(k+\ell)-2$. The isometry, membership tests for the classical set, the quantum set and its closure, and the distance bounds apply to arbitrary Bell behaviors, including signaling ones.
+
+## Finite-output witnesses and dimension growth
+
+The four-output example separates the classical and quantum sets. The development also treats the example with an additional spanning source. The 25-output and nine-output witnesses both lie in the closure of the finite-dimensional quantum set but outside the set itself. Along every approximating sequence of realizations, the largest source-share dimension tends to infinity.
+
+Appendix A gives the five-setting table with quadratic coordinates used in the 25-output construction. The nine-output case uses the [I3322 proof](vendor/I3322/MainTheorems.lean) and its extension to finite-dimensional mixed states and POVMs.
+
+## Exact membership and the external theorem
+
+For each fixed family of nonempty finite output alphabets and each enumeration of the coordinates, the network problem asks whether a probability table belongs to `closure (QH H O)`. Entries are real algebraic numbers specified by defining polynomials and rational isolating intervals. In the laminar case the decision procedure is a partial recursive function that halts on all valid codes.
+
+Section 5.3 uses the $C_{qa}$ case of Fu, Miller and Slofstra, [Theorem 1.1](https://doi.org/10.1007/s00220-024-05229-7). The hypothesis [`PaperMain.FMS1_1_Cqa`](BellEmbeddings/PaperMain.lean) specifies a single threshold. For every independent choice of the two input and two output cardinalities strictly above it, membership in the closure of the finite-dimensional Bell set is undecidable. The input promise requires only a nonnegative, normalized conditional probability table with exact real algebraic entries. It imposes no quantum, synchrony or nonsignaling condition.
+
+Lean connects the [pure-state projective and mixed-state POVM descriptions](BellEmbeddings/DilationMulti.lean) and proves that the [exact reduction](BellEmbeddings/FixedEncoding.lean) preserves validity and closure membership. The same threshold works for every nonlaminar network, with $m^2$ outputs at every party for each $m$ above the threshold.
+
+Four declarations in `PaperMain` take the external hypothesis. The theorems `original_networks_uniform` and `fixed_crossing_undecidable` give the undecidability results. The theorems `fixed_membership_iff_laminar` and `classification` use them to complete the equivalences.

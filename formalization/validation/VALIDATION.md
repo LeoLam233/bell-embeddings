@@ -1,22 +1,13 @@
-# Bell original-paper validation receipt
+# Lean verification record for v1.1.0
 
-Completed on 2026-12-05 at 17:50 UTC, using Lean 4.34.1
-(commit `5045d0056413266e57c625dcd7c365b10e377c52`).
-The verification command `bash scripts/verify-release.sh release-roots.txt validation`
-exited 0.
+The [v1.1.0 release](https://github.com/LeoLam233/bell-embeddings/releases/tag/v1.1.0) used Lean 4.34.1 ([toolchain record](lean-version.log)). On 5 December 2026 at 17:50 UTC, `bash scripts/verify-release.sh release-roots.txt validation` finished with [exit code 0](verification.exit).
 
-- Plain `lake build`: passed (3,823 jobs).
-- All 69 listed theorem declarations: `#check` and `#print axioms` passed.
-  The union is exactly `propext`, `Classical.choice`, `Quot.sound`.
-- Separate `leanchecker --fresh BellReviewedReleaseRoots`: passed,
-  covering the 23 root modules and their imported proof objects.
-- All 70 Lean source file digests and the three pin/config digests
-  rechecked successfully after the replay.
-- The lexical proof-token preflight found no live placeholders or
-  bypass constructs in the shipped proof tree. This is supplementary to
-  the transitive axiom check and actual kernel replay.
-- The independent statement audit is in `../SEMANTIC-AUDIT.md`.
+| Check | Recorded result |
+| --- | --- |
+| [Lake build](lake-build.log) | 3,823 jobs completed. |
+| [Types and axioms](axioms.log) | All [69 declarations](reviewed-roots.txt) were checked. Their combined axiom dependencies were `propext`, `Classical.choice` and `Quot.sound`. |
+| [Fresh kernel replay](kernel-replay.log) | `leanchecker --fresh BellReviewedReleaseRoots` passed for the [aggregate module](kernel-replay-input.lean) importing 23 entry modules. |
+| [Source hashes](proof-sources.sha256) | All 70 Lean sources [matched](source-recheck.log) after replay. |
+| [Dependency and configuration hashes](dependency-locks.sha256) | All three files [matched](dependency-recheck.log) after replay. |
 
-The type of the classification theorem expressly takes the published FMS Cqa
-proposition as an argument. Neither this axiom audit nor the fresh replay
-proves that argument. No recursive FMS, KMS, or Artin package is a dependency.
+The [statement map](../SEMANTIC-AUDIT.md#exact-membership-and-the-external-theorem) identifies the results that take the Fu–Miller–Slofstra theorem as a hypothesis. The [replay guide](../REPRODUCE.md) gives the commands for a new run.
